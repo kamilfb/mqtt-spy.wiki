@@ -14,4 +14,4 @@ mqtt-spy-daemon
 
 mqtt-spy & mqtt-spy-daemon
 * [Message log](MessageLog)
-* Scripting
+* [Scripting](Scripting)
