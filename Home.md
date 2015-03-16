@@ -8,6 +8,10 @@ mqtt-spy-daemon is a Java-based command line tool that does not require a GUI en
 
 Both tools are still in development, so over the next couple of months more features should become available. For details on what's currently available see the wiki.
 
+## Donations ##
+
+Of course you can use mqtt-spy for free and you don't need a licence for it. But if you find it helpful in your day to day work, and consider it being worth a few pennies or cents, please donate at http://fundraise.unicef.org.uk/MyPage/mqtt-spy or  http://www.justgiving.com/mqtt-spy. All money goes to **UNICEF**.
+
 ## Getting in touch ##
 
 If you have any suggestions, find any bugs, or would like to contribute to the project, please get in touch, either via this page or Twitter (@mqtt\_spy).
@@ -167,7 +171,3 @@ topic filtering & searching</td>
 </tr>
 
 </table>
-
-## Donations ##
-
-Of course you can use mqtt-spy for free and you don't need a licence for it. But if you find it helpful in your day to day work, and consider it being worth a few pennies or cents, please donate at http://fundraise.unicef.org.uk/MyPage/mqtt-spy or  http://www.justgiving.com/mqtt-spy. All money goes to **UNICEF**.
