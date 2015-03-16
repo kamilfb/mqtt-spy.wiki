@@ -9,8 +9,8 @@ mqtt-spy
 * Logging
 
 mqtt-spy-daemon
-* [Overview](DaemonOverview.md)
-* [Changelog](DaemonChangelog.md)
+* [Overview](DaemonOverview)
+* [Changelog](DaemonChangelog)
 
 mqtt-spy & mqtt-spy-daemon
 * Message log
