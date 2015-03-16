@@ -13,5 +13,5 @@ mqtt-spy-daemon
 * [Changelog](DaemonChangelog)
 
 mqtt-spy & mqtt-spy-daemon
-* Message log
+* [Message log](MessageLog)
 * Scripting
