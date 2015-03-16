@@ -1,6 +1,6 @@
 ## Donations ##
 
-<img src="http://baczkowicz.pl/mqtt-spy/images/unicef.png" align="right" hspace="30" vspace="5">
+<img src="http://baczkowicz.pl/mqtt-spy/images/unicef.png" align="right" hspace="30" vspace="0">
 
 Of course you can use mqtt-spy for free and you don't need a licence for it. But if you find it helpful in your day to day work, and consider it being worth a few pennies or cents, please donate at http://fundraise.unicef.org.uk/MyPage/mqtt-spy or  http://www.justgiving.com/mqtt-spy. All money goes to **UNICEF**.
 
