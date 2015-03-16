@@ -5,7 +5,7 @@ mqtt-spy
 * Overview
 * Changelog
 * [Message search](MessageSearch)
-* Configuration
+* [Configuration](Configuration)
 * [Logging](Logging)
 
 mqtt-spy-daemon
