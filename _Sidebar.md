@@ -1,4 +1,4 @@
-Home
+[Home](Home.md)
 
 mqtt-spy
 * Getting started
