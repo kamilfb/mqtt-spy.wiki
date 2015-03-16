@@ -1,7 +1,7 @@
 # Top features #
 
   * support for multiple connections (a tab of each MQTT broker connection)
-  * connection management (driven by an XML-based configuration file - for more details see [Configuration](Configuration.md))
+  * connection management (driven by an XML-based configuration file - for more details see [Configuration](Configuration))
   * high availability (multiple server URIs & automatic reconnection)
   * message publication (manual, parametrised and scripted - using JavaScript)
   * remembering and restoring recently published messages
@@ -12,7 +12,7 @@
   * support for all MQTT message/connection properties (e.g. QoS, Retained, LWT, User Authentication)
   * message content formatting and conversions (e.g. Hex or Base64 decoding)
   * perspectives & customisable pane visibility
-  * diagnostic logging, including published and received messages (for more details see [Logging](Logging.md))
+  * diagnostic logging, including published and received messages (for more details see [Logging](Logging))
   * message log - recording, exporting, replaying and offline browsing
   * checking for updates at start-up
 
@@ -45,7 +45,7 @@ From the main menu you can perform the following actions:
 
 ### Managing connections / configuration ###
 
-For information about all the various configuration parameters see the [Configuration](Configuration.md) wiki.
+For information about all the various configuration parameters see the [Configuration](Configuration) wiki.
 
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.1_edit-connections.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.1_edit-connections.png)
@@ -67,7 +67,7 @@ Additionally, the connection tab's context menu contains a shortcut to broker's 
 
 ### Scripted publications ###
 
-Apart from publishing individual messages, you can also automate message publications by using scripted publications. For more details see the [Scripting](Scripting.md) wiki.
+Apart from publishing individual messages, you can also automate message publications by using scripted publications. For more details see the [Scripting](Scripting) wiki.
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.0_scripted-publications.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.0_scripted-publications.png)
 
 ### Subscriptions ###
@@ -134,13 +134,13 @@ This means that in environments with 100s or 1000s messages per second, you can 
 
 ### Message log ###
 
-For details on creating, replaying or browsing the message log see the [Message Log](MessageLog.md) wiki.
+For details on creating, replaying or browsing the message log see the [Message Log](MessageLog) wiki.
 
 ### Exporting data ###
 
 There are a number of ways to export data collected by mqtt-spy:
 
-  * Automatically export messages as [Message Log](MessageLog.md)
+  * Automatically export messages as [Message Log](MessageLog)
   * Export individual topics or message payload - right click the subscription tab or message summary table rows
   * Export browsed messages or topics - use the 'Tools' menu button on the 'Subscriptions and received messages' pane; then select 'Export'
 
