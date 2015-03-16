@@ -172,15 +172,15 @@ topic filtering & searching</td>
 
 For more information on mqtt-spy see the following wiki pages:
 
-  * [Getting started](GettingStarted.md) (a quick guide to starting with mqtt-spy)
-  * [Overview](Overview.md) (key features & more screenshots)
-  * [Configuration](Configuration.md) (brief description of all configuration parameters)
-  * [Changelog](Changelog.md)
-  * [Logging](Logging.md)
+  * [Getting started](GettingStarted) (a quick guide to starting with mqtt-spy)
+  * [Overview](Overview) (key features & more screenshots)
+  * [Configuration](Configuration) (brief description of all configuration parameters)
+  * [Changelog](Changelog)
+  * [Logging](Logging)
 
-For information on mqtt-spy-daemon see the [Daemon](Daemon.md) wiki page and its [Changelog](DaemonChangelog.md).
+For information on mqtt-spy-daemon see the [Overview](DaemonOverview) wiki page and its [Changelog](DaemonChangelog).
 
-For help on writing scripts for both mqtt-spy and mqtt-spy-daemon see the [Scripting](Scripting.md) wiki. For details on message logging functionality see the [Message log](MessageLog.md) wiki.
+For help on writing scripts for both mqtt-spy and mqtt-spy-daemon see the [Scripting](Scripting) wiki. For details on message logging functionality see the [Message log](MessageLog) wiki.
 
 ## Dependencies ##
 
