@@ -103,7 +103,7 @@ To disable message logging, in the configuration file set `MessageLog` to `DISAB
 
 #### Message log format ####
 
-For details on the message log format, see the [Message Log](MessageLog.md) wiki.
+For details on the message log format, see the [Message Log](MessageLog) wiki.
 
 To change the format, set the `MessageLog` property to `XML_WITH_ENCODED_PAYLOAD` or `XML_WITH_PLAIN_PAYLOAD` respectively.
 
@@ -133,7 +133,7 @@ publishReply();
 
 If you want to modify the message payload, but log the original message, set the `MessageLog` element's `logBeforeScripts` flag to true. The default is false.
 
-For more details on scripting see the [Scripting](Scripting.md) wiki.
+For more details on scripting see the [Scripting](Scripting) wiki.
 
 ## Running scripts to publish messages ##
 
@@ -144,4 +144,4 @@ To configure a publication script, add the following to the connection definitio
 
 To repeat the script once it has completed, use the `repeat="true"` flag on the `BackgroundScript` element.
 
-For more details on scripting see the [Scripting](Scripting.md) wiki.
+For more details on scripting see the [Scripting](Scripting) wiki.
