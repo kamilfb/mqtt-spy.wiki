@@ -1,7 +1,7 @@
 [Home](Home)
 
 mqtt-spy
-* Getting started
+* [Getting started](GettingStarted)
 * Overview
 * Changelog
 * [Message search](MessageSearch)
