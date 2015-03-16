@@ -2,7 +2,7 @@
 
 mqtt-spy
 * [Getting started](GettingStarted)
-* Overview
+* [Overview](Overview)
 * [Changelog](Changelog)
 * [Message search](MessageSearch)
 * [Configuration](Configuration)
