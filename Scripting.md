@@ -59,11 +59,11 @@ Each connection allows you to predefine your subscriptions. One of the parameter
 
 #### Configuring publication scripts mqtt-spy-daemon ####
 
-Publication scripts are defined as 'BackgroundScripts' in mqtt-spy-daemon. For more details, see the [Daemon](Daemon.md) wiki.
+Publication scripts are defined as 'BackgroundScripts' in mqtt-spy-daemon. For more details, see the [Daemon](DaemonOverview) wiki.
 
 #### Configuring publication scripts mqtt-spy-daemon ####
 
-Subscription scripts are defined as 'scriptFile' attribute of a subscription. For more details, see the [Daemon](Daemon.md) wiki.
+Subscription scripts are defined as 'scriptFile' attribute of a subscription. For more details, see the [Daemon](DaemonOverview) wiki.
 
 ### Interface between mqtt-spy/mqtt-spy-daemon and scripts ###
 
@@ -299,7 +299,7 @@ modify();
 
 ## Search messages ##
 
-For details see the [Message Search](MessageSearch.md) wiki.
+For details see the [Message Search](MessageSearch) wiki.
 
 ## Interacting with message objects ##
 
