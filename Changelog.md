@@ -13,7 +13,7 @@ Please use with caution and report any issues:
     * One or more topics (select which from the summary table)
     * Driven by message payload or its size (could be formatted with subscription scripts; available from the summary table's context menu)
     * Message load charts (available from the subscription tab's context menu)
-    * Pan and zoom (see the [Overview](Overview.md) wiki for info)
+    * Pan and zoom (see the [Overview](Overview) wiki for info)
     * Value tooltips
   * UI improvements
     * Auto-resize for topic search field ([Issue 26](https://code.google.com/p/mqtt-spy/issues/detail?id=26))
@@ -45,7 +45,7 @@ Please use with caution and report any issues:
 
 ## 0.1.6 (released on 30/01/2015) ##
 
-  * Creating message log (audit) - see the [Message Log](MessageLog.md) wiki
+  * Creating message log (audit) - see the [Message Log](MessageLog) wiki
   * Content-based filtering for browsed messages (see the new button 'Filter')
   * Exporting browsed messages (see the 'Tools' button; this uses the XML-based message log format)
   * Fix to message order when browsing selected topics
@@ -81,7 +81,7 @@ Please use with caution and report any issues:
 
 ## 0.1.3 (released on 19/12/2014) ##
 
-  * Parametrised publications (see [Scripting](Scripting.md) wiki for details; and the 'Publish' button's menu)
+  * Parametrised publications (see [Scripting](Scripting) wiki for details; and the 'Publish' button's menu)
   * Reformatting/modifying content with subscription scripts
   * Using Eclipse Paho Java Client v1.0.1
 
@@ -90,7 +90,7 @@ Please use with caution and report any issues:
 ## 0.1.2 (released on 01/12/2014) ##
 
   * Message log browsing (see the Logger menu)
-  * Message log replay with customisable replay speed (via JS scripts; see [Scripting](Scripting.md) wiki for details)
+  * Message log replay with customisable replay speed (via JS scripts; see [Scripting](Scripting) wiki for details)
   * 'Repeat' flag in scripted publications
   * Subscription scripts (e.g. for sending auto-reply)
   * Improved formatting
@@ -111,7 +111,7 @@ Please use with caution and report any issues:
 ## 0.1.0 (released on 19/10/2014) ##
 
   * The “new secret feature” is now available on the control panel... ;-)
-  * Scripted publications (with JavaScript, using the Nashorn engine; see [Scripting](Scripting.md) wiki for details)
+  * Scripted publications (with JavaScript, using the Nashorn engine; see [Scripting](Scripting) wiki for details)
   * Improved topic filtering (new text field on 'Received messages summary')
   * Improved message storage (now keeping last X messages for each topic)
   * Perspectives (Menu -> View -> Perspectives)
