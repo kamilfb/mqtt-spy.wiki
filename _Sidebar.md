@@ -1,17 +1,17 @@
-home
+Home
 
 mqtt-spy
-* getting started
-* overview
-* changelog
-* message search
-* configuration
-* logging
+* Getting started
+* Overview
+* Changelog
+* Message search
+* Configuration
+* Logging
 
 mqtt-spy-daemon
-* overview
-* changelog
+* Overview
+* Changelog
 
 mqtt-spy & mqtt-spy-daemon
-* message log
-* scripting
+* Message log
+* Scripting
