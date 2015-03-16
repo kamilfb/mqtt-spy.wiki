@@ -4,7 +4,7 @@ mqtt-spy
 * Getting started
 * Overview
 * Changelog
-* Message search
+* [Message search](MessageSearch)
 * Configuration
 * Logging
 
