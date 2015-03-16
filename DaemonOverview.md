@@ -1,4 +1,4 @@
-# Overview #
+# What is mqtt-spy-daemon? #
 
 mqtt-spy-daemon is a Java-based command line tool. This means you can run it for example on a server that has only SSH access. The main features are:
 
