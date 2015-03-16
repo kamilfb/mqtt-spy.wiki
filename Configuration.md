@@ -66,7 +66,7 @@ To create a new topic, click "Add topic" button. This will create a new entry in
 
 ### Log ###
 
-This is where you configure message logging. For more information see the [Message Log](MessageLog.md) wiki.
+This is where you configure message logging. For more information see the [Message Log](MessageLog) wiki.
 
 ### Other ###
 
