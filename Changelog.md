@@ -120,7 +120,7 @@ Please use with caution and report any issues:
   * Bug fixes
   * ControlsFX 8.20.7 & RichTextFX 0.5
 
-### 0.0.11 ###
+### 0.0.11 (released on 27/09/2014) ###
 
   * Broker statistics (now available from the connection tab's context menu)
   * Statistics for received messages (shown as averages over 5s, 30s and 5m; see the ‘Received messages summary’ pane’s title)
@@ -131,7 +131,7 @@ Please use with caution and report any issues:
   * Minor UI improvements
   * Bug fixes
 
-### 0.0.10 ###
+### 0.0.10 (released on 20/09/2014) ###
 
   * MQTT Retained flag added for publications and subscriptions
   * MQTT Last Will and Testament settings
@@ -139,21 +139,21 @@ Please use with caution and report any issues:
   * Bug fixes
   * Now using “`_`” intead of “`-`” as the client ID timestamp separator (to make it work with IBM® WebSphere MQ)
 
-### 0.0.9 ###
+### 0.0.9 (released on 11/09/2014) ###
 
   * Control panel
     1. Configuration file checking
     1. Connection summary
     1. Checking for updates
 
-### 0.0.8 ###
+### 0.0.8 (released on 09/09/2014) ###
 
   * Improved connection management
   * Saving connection settings to configuration file
   * Support for default configuration file (stored in user’s home directory)
   * Performance improvements (handling over 100 messages / second)
 
-### 0.0.7 ###
+### 0.0.7 (released on 01/09/2014) ###
 
   * User authentication (MQTT username & password)
   * Read-only connection management
@@ -166,7 +166,7 @@ Please use with caution and report any issues:
   * Styling improvements
   * Bug fix for message content text blur
 
-### 0.0.5 ###
+### 0.0.5 (released on 08/08/2014) ###
 
   * Easy access to broker's statistics by subscribing to $SYS/# (tested with mosquitto and HiveMQ)
   * Topic filtering for received messages (driven from the summary table's context menu)
@@ -176,14 +176,14 @@ Please use with caution and report any issues:
   * Actions triggered from keyboard & mouse (subscribing and message browsing)
   * Bug fix for clearing the summary table
 
-### 0.0.4 ###
+### 0.0.4 (released on 27/07/2014)  ###
 
   * Auto-loading of the configuration file (command line usage:  --configuration=”file location”) and XSD validation
   * Formatters for incoming messages (basic formatting via GUI, more complex by using the configuration file)
   * Selected tabs have font weight set to bold, so that it's easier to spot which ones are selected
   * Minor UI improvements
 
-## 0.0.3 ##
+## 0.0.3 (released on 04/07/2014) ##
 
   * Redesigned content of the connection tab (with collapsible panes)
   * Added publication capability
@@ -192,7 +192,7 @@ Please use with caution and report any issues:
   * Added optional connection settings to the configuration file (clean session, connection timeout, keepalive)
   * General improvements
 
-## 0.0.2 ##
+## 0.0.2 (released on 22/06/2014) ##
 
   * Loading configuration files with predefined connections and subscriptions
   * New context menu item (copy subscription topic) for the subscription tab
@@ -203,6 +203,6 @@ Please use with caution and report any issues:
   * Minor UI tweaks
   * General improvements
 
-## 0.0.1 ##
+## 0.0.1 (released on 10/06/2014) ##
 
   * Initial release
