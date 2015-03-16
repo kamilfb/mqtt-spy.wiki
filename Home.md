@@ -182,17 +182,6 @@ For information on mqtt-spy-daemon see the [Overview](DaemonOverview) wiki page 
 
 For help on writing scripts for both mqtt-spy and mqtt-spy-daemon see the [Scripting](Scripting) wiki. For details on message logging functionality see the [Message log](MessageLog) wiki.
 
-## Dependencies ##
-
-The project makes use of the following projects and libraries:
-
-  * Eclipse Paho's MQTT Client Java libraries (http://www.eclipse.org/paho/)
-  * Moquette, for its topic matching functionality (https://code.google.com/p/moquette-mqtt/)
-  * ControlsFX, for various dialogs (http://fxexperience.com/controlsfx/)
-  * RichTextFX, for highlighting found text (https://github.com/TomasMikula/RichTextFX)
-  * JFXUtils, for pan & zoom in charts (https://github.com/gillius/jfxutils)
-  * Oxygen icons
-
 ## Donations ##
 
 Of course you can use mqtt-spy for free and you don't need a licence for it. But if you find it helpful in your day to day work, and consider it being worth a few pennies or cents, please donate at http://fundraise.unicef.org.uk/MyPage/mqtt-spy or  http://www.justgiving.com/mqtt-spy. All money goes to **UNICEF**.
