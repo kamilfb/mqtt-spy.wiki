@@ -2,9 +2,12 @@
 
 Please use with caution and report any issues:
 
-  * Topic summary chart (with live updates)
-  * Added message length info for publications (label goes red when new lines are detected)
-  * Eclipse Paho Java Client v1.0.2 (Paho 1.1)
+  * Added topic summary chart (with live updates; Subscription tab -> Show message count chart)
+  * Added message length info for publications (label goes red when new lines present)
+  * Upgraded to Eclipse Paho Java Client v1.0.2 (Paho 1.1)
+  * Added MQTT protocol version and support for long client IDs in connection settings (#31)
+  * Fixed UI colouring (#32)
+  * Fixed build issues (#33 and #34)
 
 ## 0.1.8 (released on 01/03/2015) ##
 
