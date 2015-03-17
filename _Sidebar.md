@@ -1,3 +1,5 @@
+[Project's welcome page](http://kamilfb.github.io/mqtt-spy/)
+
 [Home](Home)
 
 mqtt-spy
