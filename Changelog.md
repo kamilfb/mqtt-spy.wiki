@@ -5,9 +5,9 @@ Please use with caution and report any issues:
   * Added topic summary chart (with live updates; Subscription tab -> Show message count chart)
   * Added message length info for publications (label goes red when new lines present)
   * Upgraded to Eclipse Paho Java Client v1.0.2 (Paho 1.1)
-  * Added MQTT protocol version and support for long client IDs in connection settings (#31)
-  * Fixed UI colouring (#32)
-  * Fixed build issues (#33 and #34)
+  * Added MQTT protocol version and support for long client IDs in connection settings ([#31](../../issues/31))
+  * Fixed UI colouring ([#32](../../issues/32))
+  * Fixed build issues ([#33](../../issues/33) and [#34](../../issues/34))
 
 ## 0.1.8 (released on 01/03/2015) ##
 
@@ -20,12 +20,12 @@ Please use with caution and report any issues:
     * Pan and zoom (see the [Overview](Overview) wiki for info)
     * Value tooltips
   * UI improvements
-    * Auto-resize for topic search field ([Issue 26](https://code.google.com/p/mqtt-spy/issues/detail?id=26))
-    * Remembering 'resizable message pane' flag - see the 'Window' menu ([Issue 27](https://code.google.com/p/mqtt-spy/issues/detail?id=27))
+    * Auto-resize for topic search field ([#26](../../issues/26))
+    * Remembering 'resizable message pane' flag - see the 'Window' menu ([#27](../../issues/27))
     * Lists of browsed/filtered/all topics can be exported to clipboard ('Tools' -> 'Export' -> 'Topics')
     * New context menu item for the summary table - 'Filtered topics' -> 'Deselect all and select filtered topics'; other items renamed slightly
     * Application icon
-  * Text conversions (added Base64 for input and fixed [Issue 29](https://code.google.com/p/mqtt-spy/issues/detail?id=29))
+  * Text conversions (added Base64 for input and fixed [#29](../../issues/29))
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.8_charts.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.8_charts.png)
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.8_charts-local-load.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.8_charts-local-load.png)
