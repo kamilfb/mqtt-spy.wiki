@@ -145,7 +145,7 @@ topic filtering & searching</td>
 <tr>
 <td>Charts / graphing</td>
 <td align='center'>-</td>
-<td align='center'>From version 0.1.8</td>
+<td align='center'>Yes</td>
 </tr>
 
 <tr>
