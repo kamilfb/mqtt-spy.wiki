@@ -3,11 +3,12 @@
 Please use with caution and report any issues:
 
   * Added topic summary chart (with live updates; Subscription tab -> Show message count chart)
-  * Added message length info for publications (label goes red when new lines present)
+  * Added message length info for publications (label goes red when new lines present; only present in detailed views)
   * Upgraded to Eclipse Paho Java Client v1.0.2 (Paho 1.1)
   * Added MQTT protocol version and support for long client IDs in connection settings ([#31](../../issues/31))
   * Fixed UI colouring ([#32](../../issues/32))
   * Fixed build issues ([#33](../../issues/33) and [#34](../../issues/34))
+  * Removed unused dependencies (as a result the mqtt-spy jar is now 50% smaller in size)
 
 ## 0.1.8 (released on 01/03/2015) ##
 
