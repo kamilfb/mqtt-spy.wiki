@@ -1,7 +1,8 @@
 [Project's welcome page](http://kamilfb.github.io/mqtt-spy/)
 
-[Home](Home)
-[Getting involved](Getting-involved)
+[Wiki Home](Home)
+
+[How to get involved](Getting-involved)
 
 mqtt-spy
 * [Getting started](GettingStarted)
