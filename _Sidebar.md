@@ -1,6 +1,7 @@
 [Project's welcome page](http://kamilfb.github.io/mqtt-spy/)
 
 [Home](Home)
+[Getting involved](Getting-involved)
 
 mqtt-spy
 * [Getting started](GettingStarted)
@@ -10,7 +11,6 @@ mqtt-spy
 * [Configuration](Configuration)
 * [Logging](Logging)
 * [Dependencies](Dependencies)
-* [Getting involved](Getting-involved)
 * [Downloads](Downloads)
 
 mqtt-spy-daemon
