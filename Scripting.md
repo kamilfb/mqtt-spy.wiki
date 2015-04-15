@@ -254,6 +254,24 @@ function publishTime()
 publishTime();
 ```
 
+#### Publishing an image ####
+```
+function publishImage()
+{
+	var Files = Java.type("java.nio.file.Files");
+	var Paths = Java.type("java.nio.file.Paths");
+	var Path = Java.type("java.nio.file.Path");
+
+	var path = Paths.get("/home/user/Desktop/image.png");
+	var data = Files.readAllBytes(path);
+	
+	mqttspy.publish("topicForImages", data, 0, false);
+
+	return true;
+}
+
+publishImage();
+```
 ## Processing received messages ##
 
 _This feature is available from v0.0.4 of mqtt-spy-daemon and v0.1.3 of mqtt-spy._
@@ -296,26 +314,6 @@ function modify()
 
 modify();
 ```
-
-#### Publish an image ####
-```
-function publishImage()
-{
-	var Files = Java.type("java.nio.file.Files");
-	var Paths = Java.type("java.nio.file.Paths");
-	var Path = Java.type("java.nio.file.Path");
-
-	var path = Paths.get("/home/user/Desktop/image.png");
-	var data = Files.readAllBytes(path);
-	
-	mqttspy.publish("topicForImages", data, 0, false);
-
-	return true;
-}
-```
-
-publishImage();
-
 
 ## Search messages ##
 
