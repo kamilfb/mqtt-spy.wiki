@@ -1,6 +1,14 @@
-## _0.1.9 beta_ ##
+## _0.1.10 beta_ ##
 
 Please use with caution and report any issues:
+
+  * Sending and receiving binary files (e.g. images)
+      * For a sample script that sends an image see the [Scripting](Scripting) wiki
+      * For saving received files use the 'Tools' button on the subscription tab, then 'Export', 'Messages' and 'Binary file'
+  * Improved handling of large messages
+  * Removed source code referencing the UNICEF fundraising page (as requested by the Eclipse legal team in relation to contributing mqtt-spy to Eclipse Paho)
+
+## 0.1.9 (released on 15/04/2015) ##
 
   * Added topic summary chart (with live updates; Subscription tab -> Show message count chart)
   * Added message length info for publications (label goes red when new lines present; only present in detailed views)
@@ -9,6 +17,9 @@ Please use with caution and report any issues:
   * Fixed UI colouring ([#32](../../issues/32))
   * Fixed build issues ([#33](../../issues/33) and [#34](../../issues/34))
   * Removed unused dependencies (as a result the mqtt-spy jar is now 50% smaller in size)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.9_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.9_connection-tab.png)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.9_connection-list.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.9_connection-list.png)
 
 ## 0.1.8 (released on 01/03/2015) ##
 
