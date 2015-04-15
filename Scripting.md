@@ -297,6 +297,26 @@ function modify()
 modify();
 ```
 
+#### Publish an image ####
+```
+function publishImage()
+{
+	var Files = Java.type("java.nio.file.Files");
+	var Paths = Java.type("java.nio.file.Paths");
+	var Path = Java.type("java.nio.file.Path");
+
+	var path = Paths.get("/home/user/Desktop/image.png");
+	var data = Files.readAllBytes(path);
+	
+	mqttspy.publish("topicForImages", data, 0, false);
+
+	return true;
+}
+```
+
+publishImage();
+
+
 ## Search messages ##
 
 For details see the [Message Search](MessageSearch) wiki.
