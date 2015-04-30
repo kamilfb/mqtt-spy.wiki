@@ -11,7 +11,9 @@ Of course you can use mqtt-spy for free and you don't need a licence for it. But
 Compatible with JRE/JDK 8u20 & above:
   * 0.1.8 - [Mirror HTTP](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.8-jar-with-dependencies.jar)
   * 0.1.9 - [GitHub HTTP](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.9/mqtt-spy-0.1.9-jar-with-dependencies.jar) or [Mirror HTTP](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.9-jar-with-dependencies.jar)
-  * 0.1.10 beta (build 70) - [Mirror HTTP](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.10-beta-b70-jar-with-dependencies.jar)
+  * 0.1.10 - [GitHub HTTP](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.10/mqtt-spy-0.1.10-jar-with-dependencies.jar) or [Mirror HTTP](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.10-jar-with-dependencies.jar)
+
+  * 0.1.11 beta (build 72) - [Mirror HTTP]
 
 Compatible with JRE/JDK 8u5 & 8u11:
   * 0.0.11 - [Mirror HTTP](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.0.11-jar-with-dependencies.jar)
