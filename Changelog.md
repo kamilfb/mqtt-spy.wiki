@@ -1,6 +1,13 @@
-## _0.1.10 beta_ ##
+## _0.1.11 beta_ ##
 
 Please use with caution and report any issues:
+
+  * Experimental SSL/TLS support
+     * Server only authentication (tried with test.mosquitto.org)
+     * Server and client
+     * SSL properties
+
+## 0.1.10 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.1.10) on 01/05/2015) ##
 
   * Sending and receiving binary files (e.g. images)
       * For a sample script that sends an image see the [Scripting](Scripting) wiki
