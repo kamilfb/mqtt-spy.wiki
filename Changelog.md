@@ -15,6 +15,8 @@ Please use with caution and report any issues:
   * Improved handling of large messages
   * Removed source code referencing the UNICEF fundraising page (as requested by the Eclipse legal team in relation to contributing mqtt-spy to Eclipse Paho)
 
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.10_file-export.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.10_file-export.png)
+
 ## 0.1.9 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.1.9) on 15/04/2015) ##
 
   * Added topic summary chart (with live updates; Subscription tab -> Show message count chart)
