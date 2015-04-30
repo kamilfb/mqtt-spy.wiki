@@ -2,7 +2,7 @@
 
 Please use with caution and report any issues:
 
-  * Experimental SSL/TLS support
+  * Experimental SSL/TLS support ([#36](../../issues/36))
      * Server only authentication (tried with test.mosquitto.org)
      * Server and client
      * SSL properties
