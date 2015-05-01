@@ -6,6 +6,8 @@ Please use with caution and report any issues:
      * Server only authentication (tried with test.mosquitto.org)
      * Server and client
      * SSL properties
+  * Automatically populating the protocol prefix when establishing connection (e.g. tcp:// or ssl://)
+  * Updated to the latest moquette version
 
 ## 0.1.10 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.1.10) on 01/05/2015) ##
 
