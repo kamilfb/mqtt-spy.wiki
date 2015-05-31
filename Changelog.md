@@ -1,6 +1,19 @@
-## _0.1.11 beta_ ##
+## _0.2.0 early beta_ ##
 
 Please use with caution and report any issues:
+
+  * Automated testing with test cases (see wiki for details)
+     * Can be run with (connection tab’s pane visibility menu) and without a connection (see the Window menu) 
+     * Written and run as scripts; similar to publication scripts
+     * Support for any types of assertions and checks available in Java and JavaScript
+     * Divided into steps, including before (setup) and after (clean-up) sections
+     * Auto export of results
+  * Update to latest JAXB commons
+  * Improved scripting
+     * Dynamic subscriptions
+     * Access to received messages
+
+## 0.1.11 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.1.11) on 01/06/2015) ##
 
   * Experimental SSL/TLS support ([#36](../../issues/36))
      * Server only authentication (tried with test.mosquitto.org)
