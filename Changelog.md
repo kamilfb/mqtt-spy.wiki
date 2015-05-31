@@ -9,6 +9,8 @@ Please use with caution and report any issues:
   * Automatically populating the protocol prefix when establishing connection (e.g. tcp:// or ssl://)
   * Updated to the latest moquette version
 
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.11_ssl-tls.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.11_ssl-tls.png)
+
 ## 0.1.10 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.1.10) on 01/05/2015) ##
 
   * Sending and receiving binary files (e.g. images)
