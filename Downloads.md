@@ -9,17 +9,17 @@ Of course you can use mqtt-spy for free and you don't need a licence for it. But
 #### mqtt-spy ####
 
 Compatible with JRE/JDK 8u20 & above:
-  * 0.1.9 - [GitHub](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.9/mqtt-spy-0.1.9-jar-with-dependencies.jar) or [Mirror Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.9-jar-with-dependencies.jar)
-  * 0.1.10 - [GitHub](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.10/mqtt-spy-0.1.10-jar-with-dependencies.jar) or [Mirror Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.10-jar-with-dependencies.jar)
-  * 0.1.11 - [GitHub](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.11/mqtt-spy-0.1.11-jar-with-dependencies.jar) or [Mirror Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.11-jar-with-dependencies.jar)
-  * 0.2.0 beta (build 1) - [Mirror Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.2.0-beta-b1-jar-with-dependencies.jar)
+  * 0.1.9 - [GitHub](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.9/mqtt-spy-0.1.9-jar-with-dependencies.jar) or [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.9-jar-with-dependencies.jar)
+  * 0.1.10 - [GitHub](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.10/mqtt-spy-0.1.10-jar-with-dependencies.jar) or [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.10-jar-with-dependencies.jar)
+  * 0.1.11 - [GitHub](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.11/mqtt-spy-0.1.11-jar-with-dependencies.jar) or [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.1.11-jar-with-dependencies.jar)
+  * 0.2.0 beta (build 1) - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.2.0-beta-b1-jar-with-dependencies.jar)
 
 Compatible with JRE/JDK 8u5 & 8u11:
-  * 0.0.11 - [Mirror HTTP](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.0.11-jar-with-dependencies.jar)
+  * 0.0.11 - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.0.11-jar-with-dependencies.jar)
 
 #### mqtt-spy-daemon ####
 
-  * 0.0.4 - [Mirror HTTP](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.0.4-jar-with-dependencies.jar)
+  * 0.0.4 - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.0.4-jar-with-dependencies.jar)
 
 #### mqtt-spy & mqtt-spy-daemon archives ####
 Archive versions are also available at https://drive.google.com/folderview?id=0B3K44MOFJ2-PTktfSGFPRVhzcEk&usp=sharing.
