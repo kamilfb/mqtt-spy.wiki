@@ -4,21 +4,18 @@
   * connection management (driven by an XML-based configuration file - for more details see [Configuration](Configuration))
   * high availability (multiple server URIs & automatic reconnection)
   * message publication (manual, parametrised and scripted - using JavaScript)
+  * automated testing (using test cases written in JavaScript)
   * remembering and restoring recently published messages
   * multiple subscriptions & subscription summary (a tab for each subscription)
   * summary of all topics received - with search and filtering
   * handling over 1000 messages per second (tried on a standard laptop)
   * browsing, searching and filtering for received messages
-  * support for all MQTT message/connection properties (e.g. QoS, Retained, LWT, User Authentication)
+  * support for all MQTT message/connection properties (e.g. QoS, Retained, LWT, User Authentication, SSL/TLS)
   * message content formatting and conversions (e.g. Hex or Base64 decoding)
   * perspectives & customisable pane visibility
   * diagnostic logging, including published and received messages (for more details see [Logging](Logging))
   * message log - recording, exporting, replaying and offline browsing
   * checking for updates at start-up
-
-### Features to be added in the future ###
-
-  * SSL/TSL support
 
 # Control panel #
 
