@@ -57,7 +57,7 @@ The following table shows a comparison of the key features between mqtt-spy-daem
 <tr>
 <td>MQTT SSL/TSL support</td>
 <td align='center'>(from v0.1.0)</td>
-<td align='center'>(from v0.2.0)</td>
+<td align='center'>Yes</td>
 </tr>
 
 <tr>
@@ -96,6 +96,12 @@ The following table shows a comparison of the key features between mqtt-spy-daem
 <td>Scripted publications</td>
 <td align='center'>Yes (started automatically)</td>
 <td align='center'>Yes (started via GUI)</td>
+</tr>
+
+<tr>
+<td>Automated testing (test cases)</td>
+<td align='center'>(from v0.1.0)</td>
+<td align='center'>(from v0.2.0)</td>
 </tr>
 
 <tr>
