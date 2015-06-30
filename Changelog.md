@@ -12,6 +12,7 @@ Please use with caution and report any issues:
   * Improved scripting
      * Dynamic subscriptions
      * Access to received messages
+  * Improved formatting
 
 ## 0.1.11 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.1.11) on 01/06/2015) ##
 
