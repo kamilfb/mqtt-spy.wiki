@@ -25,11 +25,11 @@ Second is to configure reconnection and resubscription. With reconnection config
 
 ## Configuration ##
 
-### Configuring publication scripts mqtt-spy-daemon ###
+### Publication scripts ###
 
 Publication scripts are defined as 'BackgroundScripts' in mqtt-spy-daemon. 
 
-### Configuring publication scripts mqtt-spy-daemon ###
+### Subscription scripts ###
 
 Subscription scripts are defined as 'scriptFile' attribute of a subscription. 
 
