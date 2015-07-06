@@ -64,6 +64,57 @@ In order to predefine publication or subscription topics, selected the connectio
 
 To create a new topic, click "Add topic" button. This will create a new entry in the table (e.g. "/samplePublication/"). Double click on this new table row. An edit box should appear, in which you can type in the topic string. When happy with the typed in value, hit Enter on the keyboard - this is required by the table to submit this new value. Once submitted, mqtt-spy will check if this is any different than the previous value, and if it is, the "Apply" button should become enabled. Click on it to save the changes to the configuration file.
 
+### Configuring publication scripts  ###
+
+There are three ways to configure mqtt-spy with publications scripts:
+
+<ol type='1'>
+<blockquote><li>With auto-discovery (finds all ".js" files in given directory)</li>
+<ol type='a'>
+<blockquote><li>Using the mqtt-spy's home directory</li>
+<li>Using a user-defined directory</li>
+</blockquote></ol>
+<li>Using a predefined list of scripts (this supports auto-start and repeated execution)</li>
+</ol></blockquote>
+
+In the first case (1a), put your script file into the mqtt-spy's home directory (the same where the configuration and statistics files are stored by default) and make sure your script has ".js" suffix/extension.
+
+The second case (1b) involves some configuration, but allows you to specify a custom directory, so that you can separate out your publications scripts from other files. To do that, follow these steps:
+
+  * From the menu, select Connections -> Manage connections
+  * Select the connection you want to configure the script for
+  * Go to the Publications -> Scripts tab
+  * In "Directory with publication scripts" field, put the absolute path to the scripts directory (e.g. /home/kamil/mqtt-spy/scripts)
+  * Put the file to the configured directory (make sure your script has ".js" suffix/extension)
+  * Click Apply to save the settings
+  * Re-open the connection
+
+In the last case (2), you need to configure individual scripts. This has got one main benefit - you can define the exact list of scripts you want to have available, and you can configure each script to auto-start and to repeat its execution. To do all that, follow these steps:
+
+  * From the menu, select Connections -> Manage connections
+  * Select the connection you want to configure the script for
+  * Go to the Publications -> Scripts tab
+  * Click "Add script" (a new entry will appear in the table)
+  * Double click on the table row you want to edit
+  * Put the exact location of your script (including the full path)
+  * Press ENTER (to submit the value to the table)
+  * Set auto-start and repeat flags if desired (note: you might want the connection to auto-open and auto-connect - see the Other tab)
+  * Click "Apply" button to save your changes to the configuration file
+  * Re-open the connection
+
+In all cases, upon (re)opening the connection, you should see the script on the list of scripts in Scripted publications pane.
+
+For scripts that haven't been started, do the following:
+
+  * Right click on the script's table row to bring up the context menu
+  * Click Start
+
+If the script is valid, the status of the script should change accordingly (if you see a Failed state, check your mqtt-spy.log to see what could be causing this).
+
+### Configuring subscription scripts ###
+
+Each connection allows you to predefine your subscriptions. One of the parameters that can be defined for a subscription is 'Script'. This is the location of the script to run when a message on the given subscription is received. Please note that the provided location needs to be the full path (e.g. /home/kamil/mqtt-spy/scripts/subscriptions/on\_message\_received.js).
+
 ### Log ###
 
 This is where you configure message logging. For more information see the [Message Log](MessageLog) wiki.
