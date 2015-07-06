@@ -21,5 +21,6 @@ mqtt-spy-daemon
 * [Downloads](Downloads)
 
 mqtt-spy & mqtt-spy-daemon
-* [Message log](MessageLog)
 * [Scripting](Scripting)
+* [Message log capture](MessageLog)
+* [Message log replay](MessageLogReplay)
