@@ -23,7 +23,17 @@ First is to configure multiple server URIs - for detailed description see http:/
 
 Second is to configure reconnection and resubscription. With reconnection configured, upon connection failure, mqtt-spy-daemon will try to re-establish its broker connection to the defined server URI(s). In some cases, this will require resubscription to all topics. This can be enabled by setting the resubscription flag in the configuration.
 
-## Configuration file ##
+## Configuration ##
+
+### Configuring publication scripts mqtt-spy-daemon ###
+
+Publication scripts are defined as 'BackgroundScripts' in mqtt-spy-daemon. 
+
+### Configuring publication scripts mqtt-spy-daemon ###
+
+Subscription scripts are defined as 'scriptFile' attribute of a subscription. 
+
+### Configuration file ###
 
 The following is a sample configuration file for v0.0.3:
 ```
