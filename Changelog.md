@@ -2,17 +2,22 @@
 
 Please use with caution and report any issues:
 
-  * Automated testing with test cases (see wiki for details)
+  * Test cases (see wiki for details)
      * Can be run with (connection tab’s pane visibility menu) and without a connection (see the Window menu) 
      * Written and run as scripts; similar to publication scripts
      * Support for any types of assertions and checks available in Java and JavaScript
      * Divided into steps, including before (setup) and after (clean-up) sections
      * Auto export of results
-  * Update to latest JAXB commons
-  * Improved scripting
+  * Performance improvements
+  * UI improvements
+     * Each pane on the connection tab contains a settings button for hiding and detaching
+  * Scripting improvements
      * Dynamic subscriptions
      * Access to received messages
-  * Improved formatting
+  * Formatting improvements
+     * Formatting scripts
+     * New “Formatters” view (replaces “Converter”)
+  * Update to latest JAXB commons
 
 ## 0.1.11 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.1.11) on 01/06/2015) ##
 
