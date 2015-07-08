@@ -1,4 +1,4 @@
-## _0.2.0 early beta_ ##
+## _0.2.0 beta_ ##
 
 Please use with caution and report any issues:
 
