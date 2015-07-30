@@ -19,6 +19,10 @@ Please use with caution and report any issues:
      * New “Formatters” view (replaces “Converter”)
   * Update to latest JAXB commons
 
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.2.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.2.0_connection-tab.png)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.2.0_test-cases.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.2.0_test-cases.png)
+
 ## 0.1.11 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.1.11) on 01/06/2015) ##
 
   * Experimental SSL/TLS support ([#36](../../issues/36))
