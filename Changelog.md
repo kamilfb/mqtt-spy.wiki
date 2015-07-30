@@ -2,7 +2,7 @@
 
 Please use with caution and report any issues:
 
-  * Test cases (see wiki for details)
+  * Automated testing with test cases (see wiki for details)
      * Can be run with (connection tab’s pane visibility menu) and without a connection (see the Window menu) 
      * Written and run as scripts; similar to publication scripts
      * Support for any types of assertions and checks available in Java and JavaScript
