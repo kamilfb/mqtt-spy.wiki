@@ -1,6 +1,4 @@
-## _0.2.0 beta_ ##
-
-Please use with caution and report any issues:
+## 0.2.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.2.0) on 01/08/2015) ##
 
   * Automated testing with test cases (see wiki for details)
      * Can be run with (connection tab’s pane visibility menu) and without a connection (see the Window menu) 
