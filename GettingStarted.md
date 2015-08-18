@@ -6,7 +6,7 @@ The latest version of mqtt-spy requires at least Java Runtime Environment (JRE) 
 
 http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
 
-You can also use OpenJDK version 8, but you need to remember to install JavaFX packages as well. Otherwise it probably won't work.
+You can also use **OpenJDK** version 8, but you need to remember to install JavaFX packages as well. Otherwise it probably won't work and you're going to get `"Error: Could not find or load main class pl.baczkowicz.mqttspy.Main"`.
 
 To check the version of your installed Java use the following command:
 
