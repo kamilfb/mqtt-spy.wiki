@@ -46,9 +46,23 @@ If for any reason you don't want to install Java 8 as your default Java, just do
 
 Unpack it to your chosen location (in the following example it is a JDK unpacked to /usr/local/java/).
 
-Then, run the java executable (found in the bin directory of the JRE) with the mqtt-spy jar, e.g.:
+Then, run the java executable (found in the bin directory of the JRE) with the mqtt-spy jar.
 
-  * `/usr/local/java/jdk1.8.0_25/jre/bin/java -jar mqtt-spy-0.1.5-jar-with-dependencies.jar` (Linux)
+### Windows ###
+
+`"C:\Program Files\Java\jdk1.8.0_51\bin\java.exe" -jar mqtt-spy-0.3.0-jar-with-dependencies.jar`
+
+or
+
+`"C:\Program Files\Java\jdk1.8.0_51\bin\java.exe" -cp mqtt-spy-0.3.0-jar-with-dependencies.jar pl.baczkowicz.mqttspy.Main`
+
+##### Create shortcut / Pin to Start Menu #####
+
+You can also create a Windows shortcut, which you can then pin to your "Start Menu" or "Taskbar". Use one of the above commands as the "Target" and the folder where your mqtt-spy jar file is as the "Start in".
+
+### Linux ###
+
+`/usr/local/java/jdk1.8.0_25/jre/bin/java -jar mqtt-spy-0.1.5-jar-with-dependencies.jar`
 
 # Running with additional JARs on the classpath #
 
