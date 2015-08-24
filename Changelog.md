@@ -1,4 +1,6 @@
-_## 0.3.0 beta (build 10) ##_
+## _0.3.0 beta (build 10)_ ##
+
+Please use with caution, backup your configuration file and report any issues:
 
   * User Interface improvements
      * Connections can be now grouped into folders and reordered (drag&drop)
