@@ -1,3 +1,18 @@
+_## 0.3.0 beta (build 10) ##_
+
+  * User Interface improvements
+     * Connections can be now grouped into folders and reordered (drag&drop)
+     * Added security status to connection tabs and lists
+     * Input format for publications is now in the detailed perspectives
+     * Run with scripts now changes the Publish button's label
+     * Dropped menu "categories"
+     * Long-running message log processing can be cancelled or put into background
+  * Support for empty client ID (MQTT 3.1.1; issue 44)
+  * Added more brokers to the sample configuration file
+  * Requires at least Java 8 Update 40
+  * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later (issue 45)
+  * Bug fixes (opening message log, subcribing from the the summary tab)
+
 ## 0.2.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.2.0) on 01/08/2015) ##
 
   * Automated testing with test cases (see wiki for details)
