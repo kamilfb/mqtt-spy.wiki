@@ -2,7 +2,7 @@
 
 Please use with caution, backup your configuration file and report any issues:
 
-  * User Interface improvements
+  * User interface improvements
      * Connections can be now grouped into folders and reordered (drag&drop)
      * Added security status to connection tabs and lists
      * Input format for publications is now in the detailed perspectives
