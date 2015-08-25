@@ -5,14 +5,14 @@ Please use with caution, backup your configuration file and report any issues:
   * User interface improvements
      * Connections can be now grouped into folders and reordered (drag&drop)
      * Added security status to connection tabs and lists
-     * Input format for publications is now in the detailed perspectives
+     * Improved context menus
+     * Input format for publications is now available only in the detailed perspectives
      * Run with scripts now changes the Publish button's label
-     * Dropped menu "categories"
      * Long-running message log processing can be cancelled or put into background
-  * Support for empty client ID (MQTT 3.1.1; issue 44)
+  * Support for empty client ID (MQTT 3.1.1; https://github.com/kamilfb/mqtt-spy/issues/44)
   * Added MQTT servers to the sample configuration file (iot.eclipse.org, test.mosquitto.org, broker.mqtt-dashboard.com) - first two are configured to use TLS with server-only authentication (using publicly available certificate authority files)
   * Requires at least Java 8 Update 40
-  * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later (issue 45)
+  * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later (https://github.com/kamilfb/mqtt-spy/issues/45)
   * Bug fixes (opening message log, subcribing from the the summary tab)
 
 ## 0.2.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.2.0) on 01/08/2015) ##
