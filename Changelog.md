@@ -10,7 +10,7 @@ Please use with caution, backup your configuration file and report any issues:
      * Dropped menu "categories"
      * Long-running message log processing can be cancelled or put into background
   * Support for empty client ID (MQTT 3.1.1; issue 44)
-  * Added more brokers to the sample configuration file
+  * Added MQTT servers to the sample configuration file (iot.eclipse.org, test.mosquitto.org, broker.mqtt-dashboard.com) - first two are configured to use TLS with server-only authentication (using publicly available certificate authority files)
   * Requires at least Java 8 Update 40
   * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later (issue 45)
   * Bug fixes (opening message log, subcribing from the the summary tab)
