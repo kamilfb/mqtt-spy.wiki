@@ -56,7 +56,7 @@ The following table shows a comparison of the key features between mqtt-spy-daem
 <tr>
 <td>Required version of Java</td>
 <td align='center'>Java 7 or later</td>
-<td align='center'>Java 8 Update 20 or later</td>
+<td align='center'>Java 8 Update 40 or later</td>
 </tr>
 
 <tr>
