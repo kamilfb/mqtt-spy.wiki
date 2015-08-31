@@ -17,9 +17,10 @@ mqtt-spy is an open source project released under the Eclipse Public License (EP
 Once you've had a chance to try it and wish to continue using it, please consider making a small donation to **UNICEF**. This is not enforced in any way and relies purely on you willing to contribute! :)
 
 For personal use, it's totally up to you!
+
 For commercial use, the suggested donation is £20 / €20 / $20 (per user per year).
 
-You can make the donation directly on **UNICEF websites** or via one of the fundraising pages:
+You can make the donation directly on your local **UNICEF website** or via one of the fundraising pages:
 
    * http://fundraise.unicef.org.uk/MyPage/mqtt-spy
    * http://www.justgiving.com/mqtt-spy
