@@ -1,4 +1,4 @@
-## _0.3.0 beta (build 10)_ ##
+## _0.3.0 beta (build 11)_ ##
 
 Please use with caution, backup your configuration file and report any issues:
 
