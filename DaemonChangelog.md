@@ -1,3 +1,15 @@
+## _0.1.0 beta_ ##
+
+  * Added embeddable deployment / plug-in mode (run mqtt-spy-daemon as part of your application or test framework)
+  * Added automated testing capabilities
+     * Written and run as scripts; similar to publication scripts
+     * Support for any types of assertions and checks available in Java and JavaScript
+     * Divided into steps, including before (setup) and after (clean-up) sections
+     * Auto export of results
+  * Added support for content formatters (e.g. could be used together with scripts or test cases)
+  * Added TLS/SSL support
+  * Upgraded to Eclipse Paho Java Client v1.0.2 (Paho 1.1)
+
 ## 0.0.4 ##
 
   * Running mode - continuous or stop when all scripts finished
