@@ -25,8 +25,6 @@ You can make the donation directly on your local **UNICEF website** or via one o
    * http://fundraise.unicef.org.uk/MyPage/mqtt-spy
    * http://www.justgiving.com/mqtt-spy
 
-Thank you!
-
 ## Getting in touch ##
 
 If you have any suggestions, find any bugs, or would like to contribute to the project, please get in touch, either via this page or Twitter (@mqtt\_spy).
