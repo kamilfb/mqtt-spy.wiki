@@ -1,8 +1,19 @@
-## Donations ##
+## Licensing and donations ##
 
-<img src="http://baczkowicz.pl/mqtt-spy/images/unicef.png" align="right" hspace="30" vspace="0">
+<img src="http://baczkowicz.pl/mqtt-spy/images/unicef.png" align="right" hspace="30" vspace="5">
 
-Of course you can use mqtt-spy for free and you don't need a licence for it. But if you find it helpful in your day to day work, and consider it being worth a few pennies or cents, please donate at http://fundraise.unicef.org.uk/MyPage/mqtt-spy or  http://www.justgiving.com/mqtt-spy. All money goes to **UNICEF**.
+mqtt-spy is an open source project released under the Eclipse Public License (EPL).
+
+Once you've had a chance to try it and wish to continue using it, please consider making a small donation to **UNICEF**. This is not enforced in any way and relies purely on you willing to contribute! :)
+
+For personal use, it's totally up to you!
+
+For commercial use, the suggested donation is £20 / €20 / $20 (per user per year).
+
+You can make the donation directly on your local **UNICEF website** or via one of the fundraising pages:
+
+   * http://fundraise.unicef.org.uk/MyPage/mqtt-spy
+   * http://www.justgiving.com/mqtt-spy
 
 ## Downloads ##
 
