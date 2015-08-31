@@ -8,7 +8,7 @@ Once you've had a chance to try it and wish to continue using it, please conside
 
 For personal use, it's totally up to you!
 
-For commercial use, the suggested donation is £20 / €20 / $20 (per user per year).
+For commercial use, the suggested donation is £15 / €15 / $15 (per user per year).
 
 You can make the donation directly on your local **UNICEF website** or via one of the fundraising pages:
 
