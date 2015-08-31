@@ -8,11 +8,23 @@ mqtt-spy-daemon is a Java-based command line tool that does not require a GUI en
 
 Both tools are still in development, so over the next couple of months more features should become available. For details on what's currently available see the wiki.
 
-## Donations ##
+## Licensing and donations ##
 
 <img src="http://baczkowicz.pl/mqtt-spy/images/unicef.png" align="right" hspace="30" vspace="5">
 
-Of course you can use mqtt-spy for free and you don't need a licence for it. But if you find it helpful in your day to day work, and consider it being worth a few pennies or cents, please donate at http://fundraise.unicef.org.uk/MyPage/mqtt-spy or  http://www.justgiving.com/mqtt-spy. All money goes to **UNICEF**.
+mqtt-spy is an open source project released under the Eclipse Public License (EPL).
+
+Once you've had a chance to try it and wish to continue using it, please consider making a small donation to **UNICEF**. This is not enforced in any way and relies purely on you willing to contribute! :)
+
+For personal use, it's totally up to you!
+For commercial use, the suggested donation is £20 / €20 / $20 (per user per year).
+
+You can make the donation directly on **UNICEF websites** or via one of the fundraising pages:
+
+   * http://fundraise.unicef.org.uk/MyPage/mqtt-spy
+   * http://www.justgiving.com/mqtt-spy
+
+Thank you!
 
 ## Getting in touch ##
 
