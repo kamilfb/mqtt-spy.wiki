@@ -8,6 +8,7 @@
      * Auto export of results
   * Added support for content formatters (e.g. could be used together with scripts or test cases)
   * Added TLS/SSL support
+  * Auto-generating client ID if empty
   * Upgraded to Eclipse Paho Java Client v1.0.2 (Paho 1.1)
 
 ## 0.0.4 ##
