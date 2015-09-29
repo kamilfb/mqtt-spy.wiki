@@ -1,4 +1,4 @@
-## 0.1.0 (released on 29/09/2015) ##
+## 0.1.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy-daemon_v0.1.0) on 29/09/2015) ##
 
   * Added embeddable deployment / plug-in mode (run mqtt-spy-daemon as part of your application or test framework)
   * Added automated testing capabilities
