@@ -30,4 +30,5 @@ Compatible with JRE/JDK 8u40 and above:
 #### mqtt-spy-daemon ####
 
   * 0.0.4 - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.0.4-jar-with-dependencies.jar)
-  * 0.1.0 - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.1.0-jar-with-dependencies.jar)
+  * 0.1.0 - [GitHub](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy-daemon_v0.1.0/mqtt-spy-daemon-0.1.0-jar-with-dependencies.jar) or [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.1.0-jar-with-dependencies.jar)
+
