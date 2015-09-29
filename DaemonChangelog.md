@@ -1,4 +1,4 @@
-## _0.1.0 beta_ ##
+## 0.1.0 (released on 29/09/2015) ##
 
   * Added embeddable deployment / plug-in mode (run mqtt-spy-daemon as part of your application or test framework)
   * Added automated testing capabilities
