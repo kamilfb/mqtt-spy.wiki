@@ -1,6 +1,4 @@
-## _0.3.0 beta (build 11)_ ##
-
-Please use with caution, backup your configuration file and report any issues:
+## 0.3.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.0) on 01/10/2015) ##
 
   * User interface improvements
      * Connections can be now grouped into folders and reordered (drag&drop)
@@ -14,6 +12,10 @@ Please use with caution, backup your configuration file and report any issues:
   * Requires at least Java 8 Update 40
   * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later ([#45](../../issues/45))
   * Bug fixes (opening message log, subcribing from the the summary tab)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.e.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png)
 
 ## 0.2.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.2.0) on 01/08/2015) ##
 
