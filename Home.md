@@ -31,10 +31,10 @@ If you have any suggestions, find any bugs, or would like to contribute to the p
 
 ## Screenshots ##
 #### Control panel (mqtt-spy) ####
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.3_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.2.0_control-panel.png)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png)
 
 #### Connection tab (mqtt-spy) ####
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.1.3_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.2.0_connection-tab.png)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png)
 
 #### Console output (mqtt-spy-daemon) ####
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy-daemon_v0.0.4.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy-daemon_v0.0.4.png)
@@ -67,7 +67,7 @@ The following table shows a comparison of the key features between mqtt-spy-daem
 
 <tr>
 <td>MQTT TLS/SSL support</td>
-<td align='center'>Yes (from v0.1.0)</td>
+<td align='center'>Yes</td>
 <td align='center'>Yes</td>
 </tr>
 
@@ -111,7 +111,7 @@ The following table shows a comparison of the key features between mqtt-spy-daem
 
 <tr>
 <td>Automated testing (test cases)</td>
-<td align='center'>Yes (from v0.1.0)</td>
+<td align='center'>Yes</td>
 <td align='center'>Yes</td>
 </tr>
 
@@ -148,7 +148,7 @@ The following table shows a comparison of the key features between mqtt-spy-daem
 <tr>
 <td>Message content<br>
 formatting & conversions</td>
-<td align='center'>Yes (from v0.1.0)</td>
+<td align='center'>Yes</td>
 <td align='center'>Yes</td>
 </tr>
 
