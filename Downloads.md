@@ -10,9 +10,8 @@ For personal use, it's totally up to you!
 
 For commercial use, the suggested donation is £10 / €10 / $10 (per user per year).
 
-You can make the donation directly on your local **UNICEF website** or via one of the fundraising pages:
+You can make the donation directly on your local **UNICEF website** or via the mqtt-spy fundraising page:
 
-   * http://fundraise.unicef.org.uk/MyPage/mqtt-spy
    * http://www.justgiving.com/mqtt-spy
 
 ## Downloads ##
