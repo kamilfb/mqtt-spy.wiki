@@ -10,6 +10,8 @@ For personal use, it's totally up to you!
 
 For commercial use, the suggested donation is £10 / €10 / $10 (per user per year).
 
+<img src="https://www.justgiving.com/content/images/logos/justgiving/jg-logo-header-purple.png" align="right" hspace="30" vspace="5">
+
 You can make the donation directly on your local **UNICEF website** or via the mqtt-spy fundraising page:
 
    * http://www.justgiving.com/mqtt-spy
@@ -30,4 +32,3 @@ Compatible with JRE/JDK 8u40 and above:
 
   * 0.0.4 - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.0.4-jar-with-dependencies.jar)
   * 0.1.0 - [GitHub](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy-daemon_v0.1.0/mqtt-spy-daemon-0.1.0-jar-with-dependencies.jar) or [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.1.0-jar-with-dependencies.jar)
-
