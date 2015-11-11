@@ -85,6 +85,16 @@ pl.baczkowicz.mqttspy.Main
 pl.baczkowicz.mqttspy.Main
 ```
 
+# Specifying a custom location for the configuration file
+
+To start mqtt-spy with a custom location for the configuration file, use the "--configuration" parameter (as shown in the example below).
+
+### Windows (with default Java) ###
+
+```
+java -cp mqtt-spy-0.1.5-jar-with-dependencies.jar pl.baczkowicz.mqttspy.Main --configuration="C:\mqtt-spy\labs.xml"
+```
+
 # First steps after start-up #
 
 When you start your mqtt-spy for the first time, you are likely to see a screen similar to this:
