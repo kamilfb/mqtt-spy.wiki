@@ -1,3 +1,9 @@
+## _0.3.1 beta_ ##
+
+  * New graphics (primarily Oxygen based)
+  * Bug fixes
+     * Workaround / fix for Oracle JRE bug resulting in the Subscribe button not working properly ([#49](../../issues/49), [#50](../../issues/50))
+
 ## 0.3.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.0) on 01/10/2015) ##
 
   * User interface improvements
