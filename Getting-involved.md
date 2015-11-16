@@ -7,4 +7,4 @@ There is a number of ways you can get involved and make mqtt-spy better:
   * Become a tester - with every release there is more and more functionality in mqtt-spy, so any help with testing it before an official release would be a great help!
   * Submit a bug fix - if you like coding in Java, why not to try!
 <img src="http://baczkowicz.pl/mqtt-spy/images/unicef.png" align="right" hspace="30" vspace="0">
-  * Make a donation! The project is purely developed in author(s) 'spare time', so if you appreciate the work that has been done, please consider making a donation to UNICEF at http://fundraise.unicef.org.uk/MyPage/mqtt-spy or  http://www.justgiving.com/mqtt-spy
+  * Make a donation! The project is purely developed in author(s) 'spare time', so if you appreciate the work that has been done, please consider making a donation to UNICEF at http://www.justgiving.com/mqtt-spy
