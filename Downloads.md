@@ -36,3 +36,10 @@ Compatible with JRE/JDK 8u20-8u51:
   * 0.1.0 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy-daemon_v0.1.0/mqtt-spy-daemon-0.1.0-jar-with-dependencies.jar)
   * 0.0.4 - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.0.4-jar-with-dependencies.jar)
 
+## Download stats ##
+
+The following chart shows the number of downloads per month:
+
+<img src="http://baczkowicz.pl/mqtt-spy/releases.png" align="center">
+
+For the download counts see the [release summary](http://www.somsubhra.com/github-release-stats/?username=kamilfb&repository=mqtt-spy).
