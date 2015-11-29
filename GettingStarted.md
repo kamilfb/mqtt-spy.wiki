@@ -2,7 +2,7 @@
 
 To run mqtt-spy you need to have an appropriate version of Java, either installed or present on your operating system.
 
-The latest version of mqtt-spy requires at least Java Runtime Environment (JRE) 8 Update 20. You can download it from the Oracle website. At the point of writing this Wiki page the best place to get it from is:
+The latest version of mqtt-spy requires at least Java Runtime Environment (JRE) 8 Update 40. You can download it from the Oracle website. At the point of writing this Wiki page the best place to get it from is:
 
 http://www.oracle.com/technetwork/java/javase/downloads/jre8-downloads-2133155.html
 
@@ -14,7 +14,7 @@ To check the version of your installed Java use the following command:
 java -version
 ```
 
-If it says the version is 1.8.0\_20 or later, you are ready to go - see the 'Running with the default Java' section.
+If it says the version is 1.8.0\_40 or later, you are ready to go - see the 'Running with the default Java' section.
 
 If you have an older version, and you want to keep it as the default one, or you don't want to install Java, then - see the 'Running with custom Java version' section.
 
@@ -36,7 +36,7 @@ If this doesn't work, try starting it from the command line.
 
 To start mqtt-spy from the command line, using the default version of Java, use the following command:
 
-`java -jar mqtt-spy-0.1.5-jar-with-dependencies.jar`
+`java -jar mqtt-spy-0.3.0-jar-with-dependencies.jar`
 
 Note: this assumes your jar file is in your current folder/directory from which you are running this command.
 
@@ -62,7 +62,7 @@ You can also create a Windows shortcut, which you can then pin to your "Start Me
 
 ### Linux ###
 
-`/usr/local/java/jdk1.8.0_25/jre/bin/java -jar mqtt-spy-0.1.5-jar-with-dependencies.jar`
+`/usr/local/java/jdk1.8.0_51/jre/bin/java -jar mqtt-spy-0.3.0-jar-with-dependencies.jar`
 
 # Running with additional JARs on the classpath #
 
@@ -73,15 +73,15 @@ Below are examples of how to do it in Windows and Linux. Make sure you run this 
 ### Windows (with default Java) ###
 
 ```
-java -cp mqtt-spy-0.1.5-jar-with-dependencies.jar;lib\xmlsec-1.5.5.jar;lib\commons-logging-1.1.1.jar
+java -cp mqtt-spy-0.3.0-jar-with-dependencies.jar;lib\xmlsec-1.5.5.jar;lib\commons-logging-1.1.1.jar
 pl.baczkowicz.mqttspy.Main
 ```
 
 ### Linux (with custom Java) ###
 
 ```
-/usr/local/java/jre1.8.0_25/bin/java -cp
-"mqtt-spy-0.1.5-jar-with-dependencies.jar:lib/xmlsec-1.5.5.jar:lib/commons-logging-1.1.1.jar"
+/usr/local/java/jre1.8.0_51/bin/java -cp
+"mqtt-spy-0.3.0-jar-with-dependencies.jar:lib/xmlsec-1.5.5.jar:lib/commons-logging-1.1.1.jar"
 pl.baczkowicz.mqttspy.Main
 ```
 
@@ -92,7 +92,7 @@ To start mqtt-spy with a custom location for the configuration file, use the "--
 ### Windows (with default Java) ###
 
 ```
-java -cp mqtt-spy-0.1.5-jar-with-dependencies.jar pl.baczkowicz.mqttspy.Main --configuration="C:\mqtt-spy\labs.xml"
+java -cp mqtt-spy-0.3.0-jar-with-dependencies.jar pl.baczkowicz.mqttspy.Main --configuration="C:\mqtt-spy\labs.xml"
 ```
 
 # First steps after start-up #
