@@ -6,6 +6,12 @@
      * Workaround / fix for Oracle JRE bug resulting in the Subscribe button not working properly ([#49](../../issues/49), [#50](../../issues/50))
      * Fix for re-subscribing on reconnects ([#51](../../issues/51))
 
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_control-panel.png)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_connection-tab.png)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_about.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_about.png)
+
 ## 0.3.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.0) on 01/10/2015) ##
 
   * User interface improvements
@@ -21,7 +27,7 @@
   * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later ([#45](../../issues/45))
   * Bug fixes (opening message log, subcribing from the the summary tab)
 
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.e.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png)
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png)
 
