@@ -28,7 +28,6 @@ Compatible with JRE/JDK 8u40-8u51:
 
 Compatible with JRE/JDK 8u20-8u51:
   * 0.2.0 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.2.0/mqtt-spy-0.2.0-jar-with-dependencies.jar)
-  * 0.1.11 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.1.11/mqtt-spy-0.1.11-jar-with-dependencies.jar)
 
 #### mqtt-spy-daemon ####
 
