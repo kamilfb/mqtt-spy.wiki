@@ -1,4 +1,4 @@
-## _0.3.1 beta_ ##
+## 0.3.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.1) on 01/12/2015) ##
 
   * New 'About' window (Menu -> Help -> About)
   * New graphics (primarily Oxygen based)
