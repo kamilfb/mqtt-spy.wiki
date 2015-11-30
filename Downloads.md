@@ -21,8 +21,7 @@ You can make the donation directly on your local **UNICEF website** or via the m
 #### mqtt-spy ####
 
 Compatible with JRE/JDK 8u60 and above:
-* 0.3.1 beta build 38 - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.3.1-beta-b38-jar-with-dependencies.jar)
-* 0.3.1 beta build 24 - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.3.1-beta-b24-jar-with-dependencies.jar)
+* 0.3.1 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.3.1/mqtt-spy-0.3.1-jar-with-dependencies.jar)
 
 Compatible with JRE/JDK 8u40-8u51:
 * 0.3.0 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.3.0/mqtt-spy-0.3.0-jar-with-dependencies.jar)
