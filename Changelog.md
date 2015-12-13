@@ -1,3 +1,15 @@
+## _0.4.0 beta_ ##
+
+Please use with caution and report any issues.
+
+  * Advanced TLS/SSL options
+  * Experimental support for WebSockets (based on Eclipse Paho 1.0.3-SNAPSHOT)
+  * Configuration perspectives and a new "Basic" perspective
+  * UI improvements
+  * Dependency updates (RichTextFX & Moquette)
+
+Available for download [here](https://github.com/kamilfb/mqtt-spy/releases/tag/untagged-db573b7d3809af2975c5).
+
 ## 0.3.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.1) on 01/12/2015) ##
 
   * New 'About' window (Menu -> Help -> About)
