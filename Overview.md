@@ -1,10 +1,9 @@
 # Top features #
 
-  * support for multiple connections (a tab of each MQTT broker connection)
+  * support for multiple concurrent connections (a tab of each MQTT broker connection)
   * connection management (driven by an XML-based configuration file - for more details see [Configuration](Configuration))
   * high availability (multiple server URIs & automatic reconnection)
   * message publication (manual, parametrised and scripted - using JavaScript)
-  * automated testing (using test cases written in JavaScript)
   * remembering and restoring recently published messages
   * multiple subscriptions & subscription summary (a tab for each subscription)
   * summary of all topics received - with search and filtering
@@ -12,6 +11,8 @@
   * browsing, searching and filtering for received messages
   * support for all MQTT message/connection properties (e.g. QoS, Retained, LWT, User Authentication, SSL/TLS)
   * message content formatting and conversions (e.g. Hex or Base64 decoding)
+  * automated testing (using test cases written in JavaScript)
+  * charts (statistics and message payload-based)
   * perspectives & customisable pane visibility
   * diagnostic logging, including published and received messages (for more details see [Logging](Logging))
   * message log - recording, exporting, replaying and offline browsing
@@ -140,18 +141,3 @@ There are a number of ways to export data collected by mqtt-spy:
   * Automatically export messages as [Message Log](MessageLog)
   * Export individual topics or message payload - right click the subscription tab or message summary table rows
   * Export browsed messages or topics - use the 'Tools' menu button on the 'Subscriptions and received messages' pane; then select 'Export'
-
-### Pan and zoom in charts ###
-
-To pan around the chart, use right click drag or CTRL/CMD + left click.
-
-For zooming, use the following:
-
-  * Drag mouse (with left click) in plot area to zoom in both axes
-  * Drag mouse (with left click) on X axis to zoom in that axis only
-  * Drag mouse (with left click) on Y axis to zoom in that axis only
-  * Mouse wheel to zoom in/out plot area (X axis and Y axis)
-  * Mouse wheel on X axis to zoom in/out that axis only
-  * Mouse wheel on Y axis to zoom in/out that axis only
-
-To reset, double click on the chart or use the context menu in Options.
