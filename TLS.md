@@ -11,7 +11,7 @@ This section describes how TLS/SSL is supported by mqtt-spy (0.4.0) & mqtt-spy-d
      * CA certificate & client certificate/key
      * CA trust store & client key store
      * TLS/SSL properties
-  * support for JKS (default & .jks), JCEKS (.jceks), PKCS12 (.p12, .pfx) and BKS (.bks) trust & key stores
+  * support for various trust and key store types - JKS (default & .jks), JCEKS (.jceks), PKCS12 (.p12, .pfx) and BKS (.bks)
   * support for trust/key store and key passwords
   * comes with pre-configured CA certificates for iot.eclipse.org and test.mosquitto.org
 
