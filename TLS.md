@@ -39,6 +39,8 @@ In this mode you need to provide:
 
 ### Mode 4 - CA certificate & client certificate/key ###
 
+In this mode you need to provide:
+
  * the protocol version, e.g. TLS 1.2 
  * the location of the CA certificate
  * the location of the client certificate
