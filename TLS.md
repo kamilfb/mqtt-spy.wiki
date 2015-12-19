@@ -4,16 +4,16 @@ This section describes how TLS/SSL is supported by mqtt-spy (0.4.0) & mqtt-spy-d
 
 ## Key features ##
 
-  * support for 6 different modes of configuring TLS/SSL
+  * Support for 6 different modes of configuring TLS/SSL
      * Certificates & keys provided externally
      * CA certificate
      * CA trust store
      * CA certificate & client certificate/key
      * CA trust store & client key store
      * TLS/SSL properties
-  * support for various trust and key store types - JKS (default & .jks), JCEKS (.jceks), PKCS12 (.p12, .pfx) and BKS (.bks)
-  * support for trust/key store and key passwords
-  * comes with pre-configured CA certificates for iot.eclipse.org and test.mosquitto.org
+  * Support for various trust and key store types - JKS (default & .jks), JCEKS (.jceks), PKCS12 (.p12, .pfx) and BKS (.bks)
+  * Support for trust/key store and key passwords
+  * Comes with pre-configured CA certificates for iot.eclipse.org and test.mosquitto.org
 
 ### Mode 1 - Certificates & keys provided externally ###
 
