@@ -2,7 +2,10 @@
 
 Please use with caution and report any issues.
 
-  * Advanced TLS/SSL options
+  * Advanced TLS/SSL options (see the [TLS/SSL](TLS) wiki)
+     * Support for 6 different modes of configuring TLS/SSL
+     * Support for various trust and key store types - JKS (default & .jks), JCEKS (.jceks), PKCS12 (.p12, .pfx) and BKS (.bks)
+     * Support for trust/key store and key passwords
   * Experimental support for WebSockets (based on Eclipse Paho 1.0.3-SNAPSHOT)
   * Configuration perspectives and a new "Basic" perspective
   * UI improvements
