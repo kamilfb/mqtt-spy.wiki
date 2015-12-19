@@ -11,7 +11,7 @@ Please use with caution and report any issues.
   * UI improvements
   * Dependency updates (RichTextFX & Moquette)
 
-Available for download [here](https://github.com/kamilfb/mqtt-spy/releases/tag/untagged-db573b7d3809af2975c5).
+Available for download [here](https://github.com/kamilfb/mqtt-spy/releases/tag/untagged-a5fa435d66a3a87c6290).
 
 ## 0.3.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.1) on 01/12/2015) ##
 
