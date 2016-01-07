@@ -52,7 +52,7 @@ function replay()
 			}
 			
 			// When ready, publish the message
-			mqttspy.publish(messageLog.getMessage(i).getTopic(), messageLog.getMessage(i).getMessage(), 0, false);				
+			mqttspy.publish(messageLog.getMessage(i).getTopic(), messageLog.getMessage(i).getRawMessage(), 0, false);				
 		}
 	}
 	else
