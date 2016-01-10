@@ -10,6 +10,7 @@ Please use with caution and report any issues.
   * Configuration perspectives and a new "Basic" perspective
   * UI improvements
   * Dependency updates (RichTextFX & Moquette)
+  * Fix for issue #55
 
 Available for download [here](https://github.com/kamilfb/mqtt-spy/releases/tag/untagged-a5fa435d66a3a87c6290).
 
