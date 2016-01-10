@@ -22,7 +22,7 @@ You can make the donation directly on your local **UNICEF website** or via the m
 
 Compatible with JRE/JDK 8u60 and above:
 * 0.3.1 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.3.1/mqtt-spy-0.3.1-jar-with-dependencies.jar) ([release note](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.1))
-* 0.4.0 beta (build 4) - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/untagged-a5fa435d66a3a87c6290/mqtt-spy-0.4.0-beta-b4-jar-with-dependencies.jar) ([release note](https://github.com/kamilfb/mqtt-spy/releases/tag/untagged-a5fa435d66a3a87c6290)) and [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.0-beta-b4-jar-with-dependencies.jar)
+* 0.4.0 beta (build 4) - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/untagged-9b0adaffbe320e547674/mqtt-spy-0.4.0-beta-b7-jar-with-dependencies.jar) ([release note](https://github.com/kamilfb/mqtt-spy/releases/tag/untagged-9b0adaffbe320e547674)) and [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.0-beta-b7-jar-with-dependencies.jar)
 
 Compatible with JRE/JDK 8u40-8u51:
 * 0.3.0 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.3.0/mqtt-spy-0.3.0-jar-with-dependencies.jar) ([release note](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.0))
