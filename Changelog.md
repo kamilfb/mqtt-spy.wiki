@@ -12,7 +12,7 @@ Please use with caution and report any issues.
   * Dependency updates (RichTextFX & Moquette)
   * Fix for issue #55
 
-Available for download [here](https://github.com/kamilfb/mqtt-spy/releases/tag/untagged-9b0adaffbe320e547674).
+Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.0-beta-b7-jar-with-dependencies.jar).
 
 ## 0.3.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.1) on 01/12/2015) ##
 
