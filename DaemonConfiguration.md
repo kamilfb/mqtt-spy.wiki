@@ -8,13 +8,16 @@
 
   <Connection>
   
-	<!-- Server URI can be supplied without the tcp:// prefix or the port number (default is 1883) -->
+	<!-- Optional; to force 3.1 or 3.1.1 use "MQTT 3.1" or "MQTT 3.1.1" respectively -->
+  	<Protocol>MQTT Default</Protocol>
+  	
+	<!-- Server URI should be supplied without any prefix; port number is optional (default is 1883) -->
 	<ServerURI>localhost</ServerURI>
-	<!-- For details on multiple server URIs see http://www.eclipse.org/paho/files/javadoc/org/eclipse/paho/client/mqttv3/MqttConnectOptions.html#setServerURIs%28java.lang.String[]%29 -->
-	<!-- Use this as a back-up server -->
-	<ServerURI>tcp://localhost:1884</ServerURI>
-  			
-  	<!-- Leaving it empty will auto-generate it -->
+  	  	
+  	<!-- Optional; set to true to use WebSocket connections (over HTTP) -->
+  	<WebSocket>false</WebSocket>
+  	
+  	<!-- Leave empty to auto-generate -->
 	<ClientID></ClientID>
 			
 	<UserCredentials>
