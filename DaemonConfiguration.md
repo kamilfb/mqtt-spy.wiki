@@ -63,3 +63,52 @@
   
 </mqttspydc:MqttSpyDaemonConfiguration>
 ```
+
+### Secure connection to test.mosquitto.org ###
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<mqttspydc:MqttSpyDaemonConfiguration xmlns:mqttspydc="http://baczkowicz.pl/mqtt-spy/daemon/configuration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <Connection>
+  
+	<ServerURI>test.mosquitto.org</ServerURI>
+  	
+	<ClientID>mqtt-spy-daemon</ClientID>
+									
+	<CleanSession>true</CleanSession>
+	<ConnectionTimeout>10</ConnectionTimeout>
+	<KeepAliveInterval>10</KeepAliveInterval>
+			
+	<!-- Optional -->
+	<SSL>
+		<!-- Available modes are (see https://github.com/kamilfb/mqtt-spy/wiki/TLS for more info): 
+			  -	DISABLED 
+			  -	BASIC (externally provided values)
+			  -	SERVER_ONLY (CertificateAuthorityFile) 
+			  -	SERVER_AND_CLIENT (CertificateAuthorityFile, ClientCertificateFile, ClientKeyFile, ClientKeyPassword, ClientKeyPEM [boolean])
+			  -	SERVER_KEYSTORE (ServerKeyStoreFile, ServerKeyStorePassword) 
+			  -	SERVER_AND_CLIENT_KEYSTORES (ClientKeyPassword, ServerKeyStoreFile, ServerKeyStorePassword, ClientKeyStoreFile, ClientKeyStorePassword)
+			  -	PROPERTIES (Property -> Name/Value)
+		-->
+        <Mode>SERVER_ONLY</Mode>
+        <Protocol>TLSv1.2</Protocol>
+        <!-- This uses the built-in mosquitto.org certificate file -->
+        <CertificateAuthorityFile>/certificates/certificate_authority_files/mosquitto.org.crt</CertificateAuthorityFile>
+    </SSL>
+	
+	<ReconnectionSettings>
+		<!-- How long (in ms) to wait after previous connection attempt before trying to connect again -->
+		<RetryInterval>5000</RetryInterval>				
+		<!-- Whether to resubscribe to all topics when the connection is regained -->
+		<Resubscribe>true</Resubscribe>
+	</ReconnectionSettings>
+			
+	<MessageLog>DISABLED</MessageLog>
+
+	<!-- Note: this configuration does nothing apart from establishing a connection and keeping it - used for daemon integration to perform additional actions -->
+	<RunningMode>CONTINUOUS</RunningMode>
+  </Connection>
+  
+</mqttspydc:MqttSpyDaemonConfiguration>
+```
