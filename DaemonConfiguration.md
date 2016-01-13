@@ -2,8 +2,7 @@
 
 ### Basic configuration ###
 
-`
-
+```
 <?xml version="1.0" encoding="UTF-8"?>
 <mqttspydc:MqttSpyDaemonConfiguration xmlns:mqttspydc="http://baczkowicz.pl/mqtt-spy/daemon/configuration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
@@ -60,5 +59,4 @@
   </Connection>
   
 </mqttspydc:MqttSpyDaemonConfiguration>
-
-`
+```
