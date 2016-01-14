@@ -15,10 +15,13 @@
 	<ClientID></ClientID>
 			
 	<MessageLog>DISABLED</MessageLog>
+	
+	<!-- Receive messages publish by the sample_publish script -->
+	<Subscription topic="mqtt-spy-daemon/#" />
 			
-	<!-- Publishing sample messages -->
+	<!-- Publishing sample messages; use the built-in sample -->
 	<BackgroundScript>
-		<File>/home/user/publish.js</File>
+		<File>/sample-publish.js</File>
 	</BackgroundScript>
 
 	<!-- Exit the daemon when the script has finished -->
@@ -26,10 +29,12 @@
   </Connection>
   
 </mqttspydc:MqttSpyDaemonConfiguration>
+
 ```
 
 ### Expanded configuration ###
 
+Note: you will need to modify this configuration to point at the correct script files.
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <mqttspydc:MqttSpyDaemonConfiguration xmlns:mqttspydc="http://baczkowicz.pl/mqtt-spy/daemon/configuration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -94,6 +99,8 @@
 
 ### Secure connection to test.mosquitto.org ###
 
+Note: this configuration does nothing apart from establishing a connection and keeping it - used for daemon integration to perform additional actions.
+
 ```
 <?xml version="1.0" encoding="UTF-8"?>
 <mqttspydc:MqttSpyDaemonConfiguration xmlns:mqttspydc="http://baczkowicz.pl/mqtt-spy/daemon/configuration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
@@ -134,7 +141,6 @@
 			
 	<MessageLog>DISABLED</MessageLog>
 
-	<!-- Note: this configuration does nothing apart from establishing a connection and keeping it - used for daemon integration to perform additional actions -->
 	<RunningMode>CONTINUOUS</RunningMode>
   </Connection>
   
