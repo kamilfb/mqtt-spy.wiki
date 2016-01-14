@@ -18,7 +18,7 @@
 			
 	<!-- Publishing sample messages -->
 	<BackgroundScript>
-		<File>src/test/resources/bedroom.js</File>
+		<File>/home/user/publish.js</File>
 	</BackgroundScript>
 
 	<!-- Exit the daemon when the script has finished -->
