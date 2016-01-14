@@ -8,6 +8,34 @@
 
   <Connection>
   
+	<!-- Port number is optional (default is 1883) -->
+	<ServerURI>localhost</ServerURI>
+  	  		
+  	<!-- Leave empty to auto-generate -->
+	<ClientID></ClientID>
+			
+	<MessageLog>DISABLED</MessageLog>
+			
+	<!-- Publishing sample messages -->
+	<BackgroundScript>
+		<File>src/test/resources/bedroom.js</File>
+	</BackgroundScript>
+
+	<!-- Exit the daemon when the script has finished -->
+	<RunningMode>SCRIPTS_ONLY</RunningMode>
+  </Connection>
+  
+</mqttspydc:MqttSpyDaemonConfiguration>
+```
+
+### Expanded configuration ###
+
+```
+<?xml version="1.0" encoding="UTF-8"?>
+<mqttspydc:MqttSpyDaemonConfiguration xmlns:mqttspydc="http://baczkowicz.pl/mqtt-spy/daemon/configuration" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+
+  <Connection>
+  
 	<!-- Optional; to force 3.1 or 3.1.1 use "MQTT 3.1" or "MQTT 3.1.1" respectively -->
   	<Protocol>MQTT Default</Protocol>
   	
