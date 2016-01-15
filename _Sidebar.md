@@ -19,6 +19,7 @@ mqtt-spy-daemon
 * [Overview](DaemonOverview)
 * [Changelog](DaemonChangelog)
 * [Configuration](DaemonConfiguration)
+* [Integration](DaemonIntegration)
 * [Dependencies](DaemonDependencies)
 * [Downloads](Downloads)
 
