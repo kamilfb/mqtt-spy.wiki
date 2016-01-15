@@ -1,3 +1,16 @@
+## _0.2.0 beta_ ##
+
+Please use with caution and report any issues.
+
+  * Advanced TLS/SSL options (see the [TLS/SSL](TLS) wiki)
+     * Support for 6 different modes of configuring TLS/SSL
+     * Support for various trust and key store types - JKS (default & .jks), JCEKS (.jceks), PKCS12 (.p12, .pfx) and BKS (.bks)
+     * Support for trust/key store and key passwords
+  * Experimental support for WebSockets (based on Eclipse Paho 1.0.3-SNAPSHOT)
+  * Dependency updates (Moquette)
+
+Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-daemon-0.2.0-beta-b1-jar-with-dependencies.jar).
+
 ## 0.1.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy-daemon_v0.1.0) on 29/09/2015) ##
 
   * Added embeddable deployment / plug-in mode (run mqtt-spy-daemon as part of your application or test framework)
