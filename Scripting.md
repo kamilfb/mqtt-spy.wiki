@@ -25,7 +25,9 @@ This allows you to enrich the message, e.g. by adding a timestamp, sequence numb
 
 The defined message is available as a `message` object in your script, so for instance you can do:
 
-`mqttspy.publish(message.getTopic(), message.getPayload(), 0, false);`. For more details see the 'Interacting with message objects' section.
+`mqttspy.publish(message.getTopic(), message.getPayload(), 0, false);`
+
+For more details see the 'Interacting with message objects' section.
 
 #### Supporting methods ####
 
