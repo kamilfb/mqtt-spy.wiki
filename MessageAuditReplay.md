@@ -1,4 +1,4 @@
-In order to replay messages from a mqtt-spy message log file, use the `messageLog` object. The available methods are:
+In order to replay messages from a mqtt-spy message audit log file, use the `messageLog` object. The available methods are:
 
   * readFromFile (takes the location of the message log file; returns number of messages available)
   * getMessageCount (gets the available number of messages)
