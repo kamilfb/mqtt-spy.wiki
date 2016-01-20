@@ -1,6 +1,6 @@
 # Introduction #
 
-mqtt-spy and mqtt-spy-daemon allow you to create message logs. These a dedicated log files that only contain received messages (as opposed to diagnostic log, which contains all sorts of information about the internal workings of the application).
+mqtt-spy and mqtt-spy-daemon allow you to create message audit logs. These a dedicated log files that only contain received messages (as opposed to diagnostic log, which contains all sorts of information about the internal workings of the application).
 
 The main benefit of having a message log is that you can then perform analysis of the received messages, even hours or days after being the actual message being received. You can either you mqtt-spy to browse a message log offline, and then use all the filtering and searching functionality, or write your own scripts or tools to analyse them. Each logged message contains an index (or ID), a timestamp and all the usual message properties (e.g. topic, QoS, payload).
 
