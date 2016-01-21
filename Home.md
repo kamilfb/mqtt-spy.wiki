@@ -165,19 +165,19 @@ topic filtering & searching</td>
 </tr>
 
 <tr>
-<td>Creating message log (audit)</td>
+<td>Creating message audit log </td>
 <td align='center'>Yes</td>
 <td align='center'>Yes</td>
 </tr>
 
 <tr>
-<td>Message log browsing</td>
+<td>Message audit log browsing</td>
 <td align='center'>-</td>
 <td align='center'>Yes</td>
 </tr>
 
 <tr>
-<td>Message log replay</td>
+<td>Message audit log replay</td>
 <td align='center'>Yes</td>
 <td align='center'>Yes</td>
 </tr>
