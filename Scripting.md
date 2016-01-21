@@ -38,7 +38,7 @@ The `mqttspy` object exposes additional helper methods:
 
 #### Message log replay ####
 
-For details see the [Message Log Replay](MessageLogReplay) wiki.
+For details see the [Message Audit Replay](MessageAuditReplay) wiki.
 
 #### Script health reporting ####
 
