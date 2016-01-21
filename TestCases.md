@@ -1,4 +1,4 @@
-### Sample 1 ###
+### Sample 1 - simple pub/sub ###
 
 ```
 var TestCaseStepResult = Java.type("pl.baczkowicz.spy.testcases.TestCaseStepResult");
@@ -42,4 +42,32 @@ var step3 = function ()
 };
 
 
+```
+
+### Sample 2 - self testing with mosquitto (mqtt-spy-daemon API) ###
+
+```
+	@Test
+	public void testSslWithMosquittoConfiguration()
+	{
+		final MqttSpyDaemon daemon = new MqttSpyDaemon();
+		
+		assertTrue(daemon.start("src/test/resources/test_configurations/mosquitto-org.xml"));
+		
+		while (!daemon.canPublish())
+		{
+			logger.debug("Client not connected yet - can't start test cases... [waiting another 1000ms]");
+			ThreadingUtils.sleep(1000);
+		}
+		
+		final TestCaseResult result = daemon.runTestCase("src/test/resources/test_cases/test3/tc3.js");
+		assertTrue(result.getResult().equals(TestCaseStatus.PASSED));
+		assertTrue(result.getStepResults().size() >= 3);
+		
+		logger.info("Steps = " + result.getStepResults().stream()
+				.map(Object::toString)
+                .collect(Collectors.joining(", ")));
+		
+		daemon.stop();
+	}
 ```
