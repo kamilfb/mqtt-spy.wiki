@@ -50,7 +50,7 @@ If the script is to perform other actions than message publications, and they mi
 
 Each script can be started from the UI. Once running, a request to stop the script can be issued. That request is only going to be handled if the script calls methods the react to the interrupted status of a thread they are running in. One of those methods is `Thread.sleep(timeToSleep);`.
 
-For samples see the [Scripted publications wiki](ScriptingPublications).
+For samples see the [Scripted publications](ScriptingPublications) wiki.
 
 ## Processing received messages ##
 
@@ -62,7 +62,7 @@ There are three main uses for processing received messages with a script:
 
 The script to run is configured per subscription, and passed to the message as `receivedMessage` object.
 
-For samples see the [Scripted subscriptions wiki](ScriptingSubscriptions).
+For samples see the [Scripted subscriptions](ScriptingSubscriptions) wiki.
 
 ## Search messages ##
 
