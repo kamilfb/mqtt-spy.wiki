@@ -1,7 +1,5 @@
 # Overview #
 
-_This feature is available from v0.1.5 of mqtt-spy._
-
 When performing a message search in mqtt-spy, one of the three modes can be used:
 
   * Searching for given text in message payload (default)
