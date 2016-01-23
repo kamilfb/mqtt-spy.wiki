@@ -26,6 +26,10 @@ mqtt-spy-daemon
 mqtt-spy & mqtt-spy-daemon
 * [TLS/SSL](TLS)
 * [Scripting](Scripting)
-* [Test cases](TestCases)
-* [Message audit capture](MessageAudit)
-* [Message audit replay](MessageAuditReplay)
+   * [Publications](ScriptingPublications)
+   * [Subscriptions](ScriptingSubscriptions)   
+   * [Search](ScriptingSearch)   
+   * [Test cases](TestCases)
+* [Message audit](MessageAudit)
+   * [Recording](MessageAuditCapture)
+   * [Replay](MessageAuditReplay)
