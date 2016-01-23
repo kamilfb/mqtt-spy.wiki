@@ -36,7 +36,7 @@ The `mqttspy` object exposes additional helper methods:
   * `var result = mqttspy.execute(command);` - executes a command line command (e.g. call a system command)
   * `var success = mqttspy.instantiate(className);` - instantiates a class with the given package name and class name, e.g. by passing `com.test.MyClass`, the following object `com_test_MyClass` becomes available, e.g. `var myResult = com_test_MyClass.myCustomMethod();`
 
-#### Message log replay ####
+#### Message audit log replay ####
 
 For details see the [Message Audit Replay](MessageAuditReplay) wiki.
 
@@ -50,105 +50,9 @@ If the script is to perform other actions than message publications, and they mi
 
 Each script can be started from the UI. Once running, a request to stop the script can be issued. That request is only going to be handled if the script calls methods the react to the interrupted status of a thread they are running in. One of those methods is `Thread.sleep(timeToSleep);`.
 
-### Samples ###
+For samples see the [Scripted publications wiki](ScriptingPublications).
 
-#### Simplest publication script ####
-
-```
-mqttspy.publish("/mqtt-spy/script/sample1/", "hello :)");
-```
-
-#### Handling stop requests (mqtt-spy only) ####
-
-In order to stop a script after a stop request or an error, follow this example.
-
-```
-// Wrap the script in a method, so that you can do "return false;" in case of an error or stop request
-function publish()
-{
-	var Thread = Java.type("java.lang.Thread");
-
-	for (i = 0; i < 10; i++)
-	{
-		mqttspy.publish("/mqtt-spy/script/sample2/", "hello" + i);
-
-		// Make sure you wrap the Thread.sleep in try/catch, and do return on exception
-		try 
-		{
-			Thread.sleep(1000);
-		}
-		catch(err) 
-		{
-			return false;				
-		}
-	}
-
-	// This means all OK, script has completed without any issues and as expected
-	return true;
-}
-
-publish();
-```
-
-#### Publishing current time ####
-
-```
-function publishTime()
-{
-	var Thread = Java.type("java.lang.Thread");
-	var Date = Java.type("java.util.Date");
-	var SimpleDateFormat = Java.type("java.text.SimpleDateFormat");
-	
-	var TIME_FORMAT_WITH_SECONDS = "HH:mm:ss";
-	var TIME_WITH_SECONDS_SDF = new SimpleDateFormat(TIME_FORMAT_WITH_SECONDS);
-
-	while (true)
-	{
-		var currentTime = TIME_WITH_SECONDS_SDF.format(new Date());
-		
-		mqttspy.publish("/time/", currentTime, 0, false);
-
-		// Sleep for 1 second and handle a stop request 
-		try 
-		{
-			Thread.sleep(1000);				
-		}
-		catch(err) 
-		{
-			return false;				
-		}
-		
-		// Keep mqtt-spy informed the script is still running
-		mqttspy.touch();
-	}
-
-	return true;
-}
-
-publishTime();
-```
-
-#### Publishing an image ####
-```
-function publishImage()
-{
-	var Files = Java.type("java.nio.file.Files");
-	var Paths = Java.type("java.nio.file.Paths");
-	var Path = Java.type("java.nio.file.Path");
-
-	var path = Paths.get("/home/user/Desktop/image.png");
-	var data = Files.readAllBytes(path);
-	
-	mqttspy.publish("topicForImages", data, 0, false);
-
-	return true;
-}
-
-publishImage();
-```
 ## Processing received messages ##
-
-_This feature is available from v0.0.4 of mqtt-spy-daemon and v0.1.3 of mqtt-spy._
 
 There are three main uses for processing received messages with a script:
 
@@ -158,44 +62,13 @@ There are three main uses for processing received messages with a script:
 
 The script to run is configured per subscription, and passed to the message as `receivedMessage` object.
 
-### Samples ###
-
-#### Auto-reply ####
-
-```
-function publishReply()
-{
-	mqttspy.publish(
-			"/reply", "<simpleReply><topic>" + receivedMessage.getTopic() + "</topic>" 
-			+ "<payload><![CDATA[" + receivedMessage.getPayload() + "]]></payload>"
-			+ "</simpleReply>", 0, false);
-		
-	return true;
-}
-
-publishReply();
-```
-
-#### Modify/reformat payload ####
-
-```
-function modify()
-{
-	receivedMessage.setPayload("<wrapped>" + receivedMessage.getPayload() + "- modified :)</wrapped>");
-	
-	return true;
-}
-
-modify();
-```
+For samples see the [Scripted subscriptions wiki](ScriptingSubscriptions).
 
 ## Search messages ##
 
 For details see the [Message Search](MessageSearch) wiki.
 
 ## Interacting with message objects ##
-
-_This feature is available from v0.0.4 of mqtt-spy-daemon and v0.1.3 of mqtt-spy._
 
 Whether accessing message parameters before publication (`message` object), or processing a received message (`receivedMessage` object), the following methods are available:
 
