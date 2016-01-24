@@ -13,6 +13,10 @@ To enable the recording, go to your connection properties (see below), select th
 
 To change the size and number of message logs (default is 10MB x 5 files), edit the log4j.properties file packaged inside the mqtt-spy jar file.
 
+### Recording live messages (mqtt-spy-daemon) ###
+
+To record live messages in mqtt-spy-daemon, you need to enabled it in the XML configuration file. For the exact syntax see the [Configuration](DaemonConfiguration) wiki.
+
 ### Exporting already received messages ###
 
 To export already received messages, select the appropriate subscription tab and then click on the 'Tools' button. Select 'Export' and then choose whether you want the current message or all messages, and whether to copy it/them to the clipboard or a message log file (selected in the next step). If you select the "Message log" option, you will be prompted to select the file to save to.
