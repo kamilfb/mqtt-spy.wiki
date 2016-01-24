@@ -31,16 +31,21 @@ var step2 = function ()
 
 var step3 = function ()
 {
-	var lastMessage = mqttspy.getMessages("testcase/#").get(0).getPayload();
+	// Wait up to a second to received the expected message
+	java.lang.Thread.sleep(1000);
 	
-	if (lastMessage.equals("sample message 1"))
+	// Check if received
+	var messages = mqttspy.getMessages("testcase/#");
+	
+	var lastMessage = messages.size() > 0 ? messages.get(0).getPayload() : "";
+	
+	if ("sample message 1".equals(lastMessage))
 	{
 		return new TestCaseStepResult(TestCaseStatus.PASSED, "Correct message received");
 	}
 	
 	return new TestCaseStepResult(TestCaseStatus.FAILED, "Incorrect message received");
 };
-
 
 ```
 
