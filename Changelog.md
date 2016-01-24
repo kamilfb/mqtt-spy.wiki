@@ -11,9 +11,9 @@ Please use with caution and report any issues.
   * UI improvements
   * New audit replay (wiki to be updated soon with examples...)
   * Dependency updates (RichTextFX & Moquette)
-  * Fix for issue #55 and #57
+  * Fix for issue #55, #57 and #58
 
-Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.0-beta-b10-jar-with-dependencies.jar).
+Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.0-beta-b12-jar-with-dependencies.jar).
 
 ## 0.3.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.1) on 01/12/2015) ##
 
