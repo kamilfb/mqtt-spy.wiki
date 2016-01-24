@@ -1,21 +1,34 @@
-# Top features #
+# Overview #
+
+mqtt-spy is probably one of the most advanced open source utilities for publishing and monitoring activity on MQTT topics. It is suitable for basic day-to-day usage and power users who need an advanced utility for their MQTT-based systems.
+
+# Unique features #
+
+This brief section lists some of the unique features of mqtt-spy and what makes it different from other tools:
 
   * support for multiple concurrent connections (a tab of each MQTT broker connection)
-  * connection management (driven by an XML-based configuration file - for more details see [Configuration](Configuration))
   * high availability (multiple server URIs & automatic reconnection)
-  * message publication (manual, parametrised and scripted - using JavaScript)
-  * remembering and restoring recently published messages
-  * multiple subscriptions & subscription summary (a tab for each subscription)
-  * summary of all topics received - with search and filtering
-  * handling over 1000 messages per second (tried on a standard laptop)
-  * browsing, searching and filtering for received messages
   * support for all MQTT message/connection properties (e.g. QoS, Retained, LWT, User Authentication, SSL/TLS)
-  * message content formatting and conversions (e.g. Hex or Base64 decoding)
-  * automated testing (using test cases written in JavaScript)
-  * charts (statistics and message payload-based)
-  * perspectives & customisable pane visibility
+  * advanced security with SSL/TLS (support for most common types of handshake and key store types)
+  * publications
+    * manual, parametrised and scripted - using JavaScript
+    * remembering and restoring recently published messages
+  * subscriptions
+    * multiple concurrent subscriptions (a tab for each subscription)
+    * summary of all topics received - with search and filtering
+    * handling over 1000 messages per second (tried on a standard laptop)
+    * browsing, searching and filtering for received messages
+    * message content formatting and conversions (e.g. Hex or Base64 decoding)
+  * [automated testing](TestCases) (using test cases written in JavaScript)
+  * [charts](Charts) (statistics and message payload-based) and processing statistics
   * diagnostic logging, including published and received messages (for more details see [Logging](Logging))
-  * message log - recording, exporting, replaying and offline browsing
+  * [message audit log](MessageAudit)
+    * [recording](MessageAuditCapture)
+    * exporting
+    * [replay](MessageAuditReplay)
+    * offline browsing
+  * UI customisation
+    * perspectives & customisable pane visibility
   * checking for updates at start-up
 
 # Control panel #
@@ -130,14 +143,14 @@ If however, there are topics with lots of repetitive publications, they might fo
 
 This means that in environments with 100s or 1000s messages per second, you can still catch and analyse occasional publications on some less used topics.
 
-### Message log ###
+### Message audit ###
 
-For details on creating, replaying or browsing the message log see the [Message Log](MessageLog) wiki.
+For details on creating, replaying or browsing the message log see the [Message Audit](MessageAudit) wiki.
 
 ### Exporting data ###
 
 There are a number of ways to export data collected by mqtt-spy:
 
-  * Automatically export messages as [Message Log](MessageLog)
+  * Automatically export messages as [Message Audit Log](MessageAudit)
   * Export individual topics or message payload - right click the subscription tab or message summary table rows
   * Export browsed messages or topics - use the 'Tools' menu button on the 'Subscriptions and received messages' pane; then select 'Export'
