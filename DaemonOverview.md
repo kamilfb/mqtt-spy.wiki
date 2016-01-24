@@ -9,6 +9,8 @@ mqtt-spy-daemon is a Java-based command line tool. This means you can run it for
   * running background scripts for publishing messages
   * replaying previously recorded messages
 
+For a brief overview of the functionality take a look at the [mqtt-spy-daemon blog post](http://www.hivemq.com/blog/mqtt-toolbox-mqtt-spy-daemon) (part of the [MQTT Toolbox series](http://www.hivemq.com/blog/category/mqtt-toolbox/)).
+
 ## Running mqtt-spy-daemon ##
 
 To start the mqtt-spy-daemon, run the following command (this assumes you've already installed the appropriate JRE/JDK):
