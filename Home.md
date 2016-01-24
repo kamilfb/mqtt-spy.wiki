@@ -159,12 +159,6 @@ topic filtering & searching</td>
 </tr>
 
 <tr>
-<td>Charts / graphing</td>
-<td align='center'>-</td>
-<td align='center'>Yes</td>
-</tr>
-
-<tr>
 <td>Creating message audit log </td>
 <td align='center'>Yes</td>
 <td align='center'>Yes</td>
@@ -179,6 +173,18 @@ topic filtering & searching</td>
 <tr>
 <td>Message audit log replay</td>
 <td align='center'>Yes</td>
+<td align='center'>Yes</td>
+</tr>
+
+<tr>
+<td>Charts / graphing</td>
+<td align='center'>-</td>
+<td align='center'>Yes</td>
+</tr>
+
+<tr>
+<td>Processing statistics</td>
+<td align='center'>-</td>
 <td align='center'>Yes</td>
 </tr>
 
