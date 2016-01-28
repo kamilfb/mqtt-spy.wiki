@@ -11,7 +11,7 @@ Please use with caution and report any issues.
   * UI improvements
   * New audit replay (wiki to be updated soon with examples...)
   * Dependency updates (RichTextFX & Moquette)
-  * Fix for issue #55, #57 and #58
+  * Fix for issue [#55](https://github.com/kamilfb/mqtt-spy/issues/55), [#57](https://github.com/kamilfb/mqtt-spy/issues/57) and [#58](https://github.com/kamilfb/mqtt-spy/issues/58)
 
 Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.0-beta-b12-jar-with-dependencies.jar).
 
@@ -20,8 +20,8 @@ Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.
   * New 'About' window (Menu -> Help -> About)
   * New graphics (primarily Oxygen based)
   * Bug fixes
-     * Workaround / fix for Oracle JRE bug resulting in the Subscribe button not working properly ([#49](../../issues/49), [#50](../../issues/50))
-     * Fix for re-subscribing on reconnects ([#51](../../issues/51))
+     * Workaround / fix for Oracle JRE bug resulting in the Subscribe button not working properly ([#49](https://github.com/kamilfb/mqtt-spy/issues/49), [#50](https://github.com/kamilfb/mqtt-spy/issues/50))
+     * Fix for re-subscribing on reconnects ([#51](https://github.com/kamilfb/mqtt-spy/issues/51))
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_control-panel.png)
 
@@ -38,10 +38,10 @@ Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.
      * Input format for publications is now available only in the detailed perspectives
      * Run with scripts now changes the Publish button's label
      * Long-running message log processing can be cancelled or put into background
-  * Support for empty client ID (MQTT 3.1.1; [#44](../../issues/44))
+  * Support for empty client ID (MQTT 3.1.1; [#44](https://github.com/kamilfb/mqtt-spy/issues/44))
   * Added MQTT servers to the sample configuration file (iot.eclipse.org, test.mosquitto.org, broker.mqtt-dashboard.com) - first two are configured to use TLS with server-only authentication (using publicly available certificate authority files)
   * Requires at least Java 8 Update 40
-  * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later ([#45](../../issues/45))
+  * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later ([#45](https://github.com/kamilfb/mqtt-spy/issues/45))
   * Bug fixes (opening message log, subcribing from the the summary tab)
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png)
