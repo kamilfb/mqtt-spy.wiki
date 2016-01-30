@@ -15,6 +15,12 @@ Please use with caution and report any issues.
 
 Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.0-beta-b12-jar-with-dependencies.jar).
 
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_connection-tab.png)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_ssl-tls.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_ssl-tls.png)
+
 ## 0.3.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.1) on 01/12/2015) ##
 
   * New 'About' window (Menu -> Help -> About)
@@ -22,8 +28,6 @@ Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.
   * Bug fixes
      * Workaround / fix for Oracle JRE bug resulting in the Subscribe button not working properly ([#49](https://github.com/kamilfb/mqtt-spy/issues/49), [#50](https://github.com/kamilfb/mqtt-spy/issues/50))
      * Fix for re-subscribing on reconnects ([#51](https://github.com/kamilfb/mqtt-spy/issues/51))
-
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_control-panel.png)
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.1_connection-tab.png)
 
@@ -43,8 +47,6 @@ Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.
   * Requires at least Java 8 Update 40
   * Removed dependency on ControlsFx, which was causing issues with Java 8 Update 60 and later ([#45](https://github.com/kamilfb/mqtt-spy/issues/45))
   * Bug fixes (opening message log, subcribing from the the summary tab)
-
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png)
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png)
 
