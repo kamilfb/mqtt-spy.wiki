@@ -1,6 +1,4 @@
-## _0.4.0 beta_ ##
-
-Please use with caution and report any issues.
+## 0.4.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0) on 01/02/2016) ##
 
   * Advanced TLS/SSL options (see the [TLS/SSL](TLS) wiki)
      * Support for 6 different modes of configuring TLS/SSL
@@ -12,8 +10,6 @@ Please use with caution and report any issues.
   * New audit replay (wiki to be updated soon with examples...)
   * Dependency updates (RichTextFX & Moquette)
   * Fix for issue [#55](https://github.com/kamilfb/mqtt-spy/issues/55), [#57](https://github.com/kamilfb/mqtt-spy/issues/57) and [#58](https://github.com/kamilfb/mqtt-spy/issues/58)
-
-Available for download [here](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.4.0-beta-b12-jar-with-dependencies.jar).
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png)
 
