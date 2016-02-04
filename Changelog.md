@@ -1,3 +1,9 @@
+## _0.5.0 beta_ ##
+
+Please use with caution and report any issues:
+
+  * Support for Eclipse Kura's message payload ([#56](https://github.com/kamilfb/mqtt-spy/issues/56))
+
 ## 0.4.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0) on 01/02/2016) ##
 
   * Advanced TLS/SSL options (see the [TLS/SSL](TLS) wiki)
