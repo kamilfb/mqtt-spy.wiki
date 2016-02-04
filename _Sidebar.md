@@ -9,6 +9,7 @@ mqtt-spy
 * [Overview](Overview)
 * [Changelog](Changelog)
 * [Message search](MessageSearch)
+* [Formatting](Formatting)
 * [Charts](Charts)
 * [Configuration](Configuration)
 * [Logging](Logging)
