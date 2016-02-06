@@ -30,10 +30,10 @@ If you have any suggestions, find any bugs, or would like to contribute to the p
 
 ## Screenshots ##
 #### Control panel (mqtt-spy) ####
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_control-panel.png)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png)
 
 #### Connection tab (mqtt-spy) ####
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.3.0_connection-tab.png)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_connection-tab.png)
 
 #### Console output (mqtt-spy-daemon) ####
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy-daemon_v0.0.4.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy-daemon_v0.0.4.png)
@@ -55,7 +55,7 @@ The following table shows a comparison of the key features between mqtt-spy-daem
 <tr>
 <td>Required version of Java</td>
 <td align='center'>Java 7 or later</td>
-<td align='center'>Java 8 Update 40 or later</td>
+<td align='center'>Java 8 Update 60 or later</td>
 </tr>
 
 <tr>
@@ -146,7 +146,7 @@ The following table shows a comparison of the key features between mqtt-spy-daem
 
 <tr>
 <td>Message content<br>
-formatting & conversions</td>
+decoding & formatting</td>
 <td align='center'>Yes</td>
 <td align='center'>Yes</td>
 </tr>
