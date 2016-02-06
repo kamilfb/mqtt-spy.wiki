@@ -2,9 +2,10 @@
 
 Please use with caution and report any issues:
 
-  * Support for Eclipse Kura's message payload ([#56](https://github.com/kamilfb/mqtt-spy/issues/56))
+  * Support for decoding Eclipse Kura's message payload ([#56](https://github.com/kamilfb/mqtt-spy/issues/56))
+  * Fix for TLS/SSL keys when using key files rather than keystores ([#63](https://github.com/kamilfb/mqtt-spy/issues/63))
 
-[Click here to download.](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.5.0-beta-b4-jar-with-dependencies.jar)
+[Click here to download build 5.](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.5.0-beta-b5-jar-with-dependencies.jar)
 
 ## 0.4.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0) on 01/02/2016) ##
 
