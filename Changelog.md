@@ -18,7 +18,7 @@ Please use with caution and report any issues:
   * UI improvements
   * New audit replay (wiki to be updated soon with examples...)
   * Dependency updates (RichTextFX & Moquette)
-  * Fix for issue [#55](https://github.com/kamilfb/mqtt-spy/issues/55), [#57](https://github.com/kamilfb/mqtt-spy/issues/57) and [#58](https://github.com/kamilfb/mqtt-spy/issues/58)
+  * Fix for issues [#55](https://github.com/kamilfb/mqtt-spy/issues/55), [#57](https://github.com/kamilfb/mqtt-spy/issues/57) and [#58](https://github.com/kamilfb/mqtt-spy/issues/58)
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png)
 
