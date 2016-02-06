@@ -3,7 +3,7 @@
 Please use with caution and report any issues:
 
   * Support for decoding Eclipse Kura's message payload ([#56](https://github.com/kamilfb/mqtt-spy/issues/56))
-  * Manual and auto export of charts as PNG images - see "Options" button on the chart window ([#60](https://github.com/kamilfb/mqtt-spy/issues/60))
+  * Manual and auto export of charts as PNG images - see the "Options" button ([#60](https://github.com/kamilfb/mqtt-spy/issues/60))
   * Fix for TLS/SSL keys when using key files rather than keystores ([#63](https://github.com/kamilfb/mqtt-spy/issues/63))
 
 [Click here to download build 5.](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.5.0-beta-b5-jar-with-dependencies.jar)
