@@ -7,7 +7,7 @@ Please use with caution and report any issues:
      * The "Subscriptions and received messages" tab pane has now got a new tab symbol
      * Clicking on the new tab symbol or Ctrl+S will pop up a window for creating a new subscription
      * Hold the Control button when hitting Enter or clicking on Subscribe to keep the window
-     * This means sizing of other panes (e.g. "Scripted publications") should work properly now ([#25](https://github.com/kamilfb/mqtt-spy/issues/25))
+     * (Re)sizing of other panes (e.g. "Scripted publications") should work properly now ([#25](https://github.com/kamilfb/mqtt-spy/issues/25))
   * Support for decoding Eclipse Kura's message payload ([#56](https://github.com/kamilfb/mqtt-spy/issues/56))
   * Manual and auto export of charts as PNG images - see the "Options" button ([#60](https://github.com/kamilfb/mqtt-spy/issues/60))
   * Fix for TLS/SSL keys when using key files rather than keystores ([#63](https://github.com/kamilfb/mqtt-spy/issues/63))
