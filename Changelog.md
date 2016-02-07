@@ -2,11 +2,18 @@
 
 Please use with caution and report any issues:
 
+  * New way of creating subscritions
+     * By default the "Define new subscription" pane is now hidden
+     * The "Subscriptions and received messages" tab pane has now got a new tab symbol
+     * Clicking on the new tab symbol or Ctrl+S will pop up a window for creating a new subscription
+     * Hold the Control button when hitting Enter or clicking on Subscribe to keep the window
+     * This means sizing of other panes (e.g. "Scripted publications") should work properly now
   * Support for decoding Eclipse Kura's message payload ([#56](https://github.com/kamilfb/mqtt-spy/issues/56))
   * Manual and auto export of charts as PNG images - see the "Options" button ([#60](https://github.com/kamilfb/mqtt-spy/issues/60))
   * Fix for TLS/SSL keys when using key files rather than keystores ([#63](https://github.com/kamilfb/mqtt-spy/issues/63))
+  * Fix for script's stop command not working when repeat flag selected ([#64](https://github.com/kamilfb/mqtt-spy/issues/64))
 
-[Click here to download build 5.](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.5.0-beta-b5-jar-with-dependencies.jar)
+[Click here to download build 6.](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.5.0-beta-b6-jar-with-dependencies.jar)
 
 ## 0.4.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0) on 01/02/2016) ##
 
