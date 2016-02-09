@@ -25,9 +25,6 @@ Compatible with JRE/JDK 8u60 and above:
 * 0.4.0 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.4.0/mqtt-spy-0.4.0-jar-with-dependencies.jar) ([release note](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0))
 * 0.5.0 beta (build 6) - [Mirror HTTP server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.5.0-beta-b6-jar-with-dependencies.jar) ([changelog](Changelog))
 
-Compatible with JRE/JDK 8u40-8u51:
-* 0.3.0 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy_v0.3.0/mqtt-spy-0.3.0-jar-with-dependencies.jar) ([release note](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.3.0))
-
 #### mqtt-spy-daemon ####
 
   * 0.1.0 - [GitHub download](https://github.com/kamilfb/mqtt-spy/releases/download/mqtt-spy-daemon_v0.1.0/mqtt-spy-daemon-0.1.0-jar-with-dependencies.jar) ([release note](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy-daemon_v0.1.0))
