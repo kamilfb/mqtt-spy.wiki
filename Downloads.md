@@ -34,6 +34,6 @@ Compatible with JRE/JDK 8u60 and above:
 
 The following chart shows the number of downloads per month:
 
-<img src="http://baczkowicz.pl/mqtt-spy/releases_2016_01.png" align="center">
+<img src="http://baczkowicz.pl/mqtt-spy/releases_2016_02.png" align="center">
 
 For the download counts see the [release summary](http://www.somsubhra.com/github-release-stats/?username=kamilfb&repository=mqtt-spy).
