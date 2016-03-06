@@ -34,7 +34,7 @@ For pretty formatting in the message browser window define a ```pretty()``` func
 
 ### Formatting Eclipse Kura payload ###
 
-To format Eclipse Kura messages, you can either use the built-in formatter or create a new one with the following content:
+To format Eclipse Kura messages, you can either use the built-in formatter (with pretty JSON formatting) or create a new one with the following content, giving you Eclipse Kura messages shown as JSON:
 
 ```
 function format()
