@@ -21,9 +21,12 @@ Please use with caution and report any issues:
      * New context menu item ("Set script directory") to reload scripts from a given location
      * Default sort order applied
   * Fix for TLS/SSL keys when using key files rather than keystores ([#63](https://github.com/kamilfb/mqtt-spy/issues/63))
-  * Fix for script's stop command not working when repeat flag selected ([#64](https://github.com/kamilfb/mqtt-spy/issues/64))
+  * Fix for script's stop command not working when repeat flag selected ([#64](https://github.com/kamilfb/mqtt-
+spy/issues/64))
+  * Fix for resizing the main window when larger fonts are configured in the OS ([#66](https://github.com/kamilfb/mqtt-spy/issues/66))
+  * Fix for resizing the connection properties window ([#68](https://github.com/kamilfb/mqtt-spy/issues/68))
 
-[Click here to download build 7.](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.5.0-beta-b7-jar-with-dependencies.jar)
+[Click here to download build 15.](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.5.0-beta-b15-jar-with-dependencies.jar)
 
 ## 0.4.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0) on 01/02/2016) ##
 
