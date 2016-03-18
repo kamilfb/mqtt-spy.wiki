@@ -6,6 +6,7 @@ Please use with caution and report any issues:
      * By default the "Define new subscription" pane is now hidden (unless you are in the Basic perspective)
      * The "Subscriptions and received messages" tab pane has now got a new tab symbol
      * Clicking on the new tab symbol or Ctrl+Shift+S will pop up a window for creating a new subscription
+     * Right click allows you to attach the window instead
      * Hold the Control button when hitting Enter or clicking on Subscribe to keep the window
      * (Re)sizing of other panes (e.g. "Scripted publications") should work properly now ([#25](https://github.com/kamilfb/mqtt-spy/issues/25))
   * New "Basic" perspective
@@ -20,6 +21,11 @@ Please use with caution and report any issues:
      * Showing subfolder name (if applicable)
      * New context menu item ("Set script directory") to reload scripts from a given location
      * Default sort order applied
+  * Keyboard shortcuts
+     * Ctrl + N for new connection
+     * Ctrl + M for managing connections
+     * Ctrl + Shift + S for new subscription
+  * New built-in CA certificate for iot.eclipse.org (needed after Eclipse moved to Let's Encrypt certificates)
   * Fix for TLS/SSL keys when using key files rather than keystores ([#63](https://github.com/kamilfb/mqtt-spy/issues/63))
   * Fix for script's stop command not working when repeat flag selected ([#64](https://github.com/kamilfb/mqtt-
 spy/issues/64))
