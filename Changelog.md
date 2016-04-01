@@ -29,7 +29,7 @@
 spy/issues/64))
   * Fix for resizing the main window when larger fonts are configured in the OS ([#66](https://github.com/kamilfb/mqtt-spy/issues/66))
   * Fix for resizing the connection properties window ([#68](https://github.com/kamilfb/mqtt-spy/issues/68))
-  * Fix for "new" subscription tab ([#69](https://github.com/kamilfb/mqtt-spy/issues/69))
+  * Fix for "new subscription" tab ([#69](https://github.com/kamilfb/mqtt-spy/issues/69))
   * Fix for saving messages as scripts ([#70](https://github.com/kamilfb/mqtt-spy/issues/70))
 
 ## 0.4.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0) on 01/02/2016) ##
