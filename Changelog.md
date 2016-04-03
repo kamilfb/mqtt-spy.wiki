@@ -36,6 +36,8 @@ spy/issues/64))
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.0_connection-tab.png)
 
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.0_kura.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.0_kura.png)
+
 ## 0.4.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0) on 01/02/2016) ##
 
   * Advanced TLS/SSL options (see the [TLS/SSL](TLS) wiki)
