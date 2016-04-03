@@ -32,6 +32,10 @@ spy/issues/64))
   * Fix for "new subscription" tab ([#69](https://github.com/kamilfb/mqtt-spy/issues/69))
   * Fix for saving messages as scripts ([#70](https://github.com/kamilfb/mqtt-spy/issues/70))
 
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.0_connection-tab.png)
+
 ## 0.4.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.4.0) on 01/02/2016) ##
 
   * Advanced TLS/SSL options (see the [TLS/SSL](TLS) wiki)
@@ -44,8 +48,6 @@ spy/issues/64))
   * New audit replay (wiki to be updated soon with examples...)
   * Dependency updates (RichTextFX & Moquette)
   * Fix for issues [#55](https://github.com/kamilfb/mqtt-spy/issues/55), [#57](https://github.com/kamilfb/mqtt-spy/issues/57) and [#58](https://github.com/kamilfb/mqtt-spy/issues/58)
-
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png)
 
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_connection-tab.png)
 
