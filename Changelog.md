@@ -4,7 +4,7 @@ Please use with caution and report any issues:
 
   * Editable chart series with support for custom JSONPath expressions
   * Enhanced searching capability for JSON object with inline scripts with JSONPath
-  * Minor fixes and improvements
+  * Minor fixes and improvements ([#771](https://github.com/kamilfb/mqtt-spy/issues/71), [#72](https://github.com/kamilfb/mqtt-spy/issues/72) and [#77](https://github.com/kamilfb/mqtt-spy/issues/77))
 
 ## 0.5.0 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.0) on 01/04/2016) ##
 
