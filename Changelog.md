@@ -1,6 +1,4 @@
-## _0.6.0 beta_ ##
-
-Please use with caution and report any issues:
+## 0.5.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.1) on 01/06/2016) ##
 
   * Editable chart series with support for custom JSONPath expressions
   * Enhanced searching capability for JSON object with inline scripts with JSONPath
