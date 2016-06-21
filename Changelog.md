@@ -1,3 +1,11 @@
+## _Next Beta_ ##
+
+Please use with caution and report any issues:
+
+  * Chart series now support custom XPath expressions for XML documents without namespaces ([#80](https://github.com/kamilfb/mqtt-spy/issues/80))
+  * Formatters bug fix ([#84](https://github.com/kamilfb/mqtt-spy/issues/84)) - affecting only version 0.5.1
+  * Pane detaching bug fix ([#85](https://github.com/kamilfb/mqtt-spy/issues/85))
+
 ## 0.5.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.1) on 01/06/2016) ##
 
   * Editable chart series with support for custom JSONPath expressions
