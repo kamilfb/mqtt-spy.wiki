@@ -1,12 +1,10 @@
-## _Next Beta_ ##
-
-Please use with caution and report any issues:
+## 0.5.2 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.2) on 01/07/2016) ##
 
   * Chart series now support custom XPath expressions for XML documents without namespaces ([#80](https://github.com/kamilfb/mqtt-spy/issues/80))
-  * Formatters bug fix ([#84](https://github.com/kamilfb/mqtt-spy/issues/84)) - affecting only version 0.5.1
+  * Formatters bug fix ([#84](https://github.com/kamilfb/mqtt-spy/issues/84) & [#86](https://github.com/kamilfb/mqtt-spy/issues/86)) - affecting only version 0.5.1
   * Pane detaching bug fix ([#85](https://github.com/kamilfb/mqtt-spy/issues/85))
 
-Download: 0.6.0 beta (build 46) - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.6.0-beta-b46-jar-with-dependencies.jar)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.2_charts.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.2_xpath-charts.png)
 
 ## 0.5.1 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.1) on 01/06/2016) ##
 
