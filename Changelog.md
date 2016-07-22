@@ -1,3 +1,11 @@
+## _Next Beta_ ##
+
+Please use with caution and report any issues:
+
+  * Test cases pane fix - not being able to show the pane for a connection - affecting only version 0.5.1+
+
+Latest version: 0.6.0 beta (build 48) - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.6.0-beta-b48-jar-with-dependencies.jar)
+
 ## 0.5.2 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.2) on 01/07/2016) ##
 
   * Chart series now support custom XPath expressions for XML documents without namespaces ([#80](https://github.com/kamilfb/mqtt-spy/issues/80))
