@@ -4,28 +4,26 @@
 #### Auto-reply ####
 
 ```
-function publishReply()
-{
-	mqttspy.publish(
+
+function onMessage()
+{	
+	mqtt.publish(
 			"/reply", "<simpleReply><topic>" + receivedMessage.getTopic() + "</topic>" 
 			+ "<payload><![CDATA[" + receivedMessage.getPayload() + "]]></payload>"
 			+ "</simpleReply>", 0, false);
-		
+
 	return true;
 }
 
-publishReply();
 ```
 
 #### Modify/reformat payload ####
 
 ```
-function modify()
-{
-	receivedMessage.setPayload("<wrapped>" + receivedMessage.getPayload() + "- modified :)</wrapped>");
-	
+function onMessage()
+{	
+	receivedMessage.setPayload("<tag>" + receivedMessage.getPayload() + "- modified :)</tag>");
+
 	return true;
 }
-
-modify();
 ```
