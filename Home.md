@@ -33,7 +33,7 @@ If you have any suggestions, find any bugs, or would like to contribute to the p
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.4.0_control-panel.png)
 
 #### Connection tab (mqtt-spy) ####
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.0_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.0_connection-tab.png)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.3_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.3_connection-tab.png)
 
 #### Console output (mqtt-spy-daemon) ####
 ![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy-daemon_v0.0.4.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy-daemon_v0.0.4.png)
