@@ -2,11 +2,17 @@
 
 Please use with caution and report any issues:
 
+  * Support for changing message browser layout
+
+Latest version: 0.6.0 beta (build 50) - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.6.0-beta-b50-jar-with-dependencies.jar)
+
+## 0.5.3 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.3) on 01/08/2016) ##
+
   * Message browsing now possible with a scroll bar (mouse click, drag & scroll)
   * Message filter moved to the Tools menu button
   * Test cases pane fix - not being able to show the pane for a connection - affecting only version 0.5.1+
 
-Latest version: 0.6.0 beta (build 50) - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.6.0-beta-b50-jar-with-dependencies.jar)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.3_connection-tab.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.3_connection-tab.png)
 
 ## 0.5.2 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.2) on 01/07/2016) ##
 
