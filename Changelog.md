@@ -2,7 +2,8 @@
 
 Please use with caution and report any issues:
 
-  * Support for changing message browser layout
+  * Experimental support for displaying messages in a list (#74)
+  * Experimental support for changing message browser layout
 
 Latest version: 0.6.0 beta (build 51) - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.6.0-beta-b51-jar-with-dependencies.jar)
 
