@@ -63,7 +63,7 @@ There are three main uses for processing received messages with a script:
 
 The script to run is configured per subscription, and passed to the message as `receivedMessage` object.
 
-For samples see the [Scripted subscriptions](ScriptingSubscriptions) wiki.
+For how to configure a subscription script and samples see the [Scripted subscriptions](ScriptingSubscriptions) wiki.
 
 ## Search messages ##
 
