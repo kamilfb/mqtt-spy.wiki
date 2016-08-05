@@ -12,10 +12,11 @@ Most interaction between a script and mqtt-spy/mqtt-spy-daemon is done via the `
 
 #### Publishing messages ####
 
-In order to publish messages, the script must call an appropriate method on the `mqttspy` object. There are two methods available for publishing messages:
+In order to publish messages, the script must call an appropriate method on the `mqtt` object. There are two methods available for publishing messages:
 
-  * `mqttspy.publish(topic, messagePayload);`
-  * `mqttspy.publish(topic, messagePayload, qos, retained);`
+  * `mqtt.publish(topic, stringPayload);`
+  * `mqtt.publish(topic, stringPayload, qos, retained);`
+  * `mqtt.publish(topic, binaryPayload, qos, retained);`
 
 #### Publishing parametrised messages (mqtt-spy only) ####
 
@@ -25,13 +26,13 @@ This allows you to enrich the message, e.g. by adding a timestamp, sequence numb
 
 The defined message is available as a `message` object in your script, so for instance you can do:
 
-`mqttspy.publish(message.getTopic(), message.getPayload(), 0, false);`
+`mqtt.publish(message.getTopic(), message.getPayload(), 0, false);`
 
 For more details see the 'Interacting with message objects' section.
 
 #### Supporting methods ####
 
-The `mqttspy` object exposes additional helper methods:
+The `spy` object exposes additional helper methods:
 
   * `var result = mqttspy.execute(command);` - executes a command line command (e.g. call a system command)
   * `var success = mqttspy.instantiate(className);` - instantiates a class with the given package name and class name, e.g. by passing `com.test.MyClass`, the following object `com_test_MyClass` becomes available, e.g. `var myResult = com_test_MyClass.myCustomMethod();`
@@ -42,9 +43,9 @@ For details see the [Message Audit Replay](MessageAuditReplay) wiki.
 
 #### Script health reporting ####
 
-mqtt-spy keeps an eye on the running scripts, detecting whether the script is publishing messages or reporting it is not frozen. If the script is to perform regular long sleeps, use the `mqttspy.setScriptTimetout(timeoutInMilliseconds);` method to increase the default value of 5 seconds (5000ms).
+mqtt-spy keeps an eye on the running scripts, detecting whether the script is publishing messages or reporting it is not frozen. If the script is to perform regular long sleeps, use the `spy.setScriptTimetout(timeoutInMilliseconds);` method to increase the default value of 5 seconds (5000ms).
 
-If the script is to perform other actions than message publications, and they might take a long time, call `mqttspy.touch();` to inform mqtt-spy that the script is alive and running OK.
+If the script is to perform other actions than message publications, and they might take a long time, call `spy.touch();` to inform mqtt-spy that the script is alive and running OK.
 
 ### Interacting with the script from the UI (mqtt-spy only) ###
 
@@ -77,6 +78,8 @@ Whether accessing message parameters before publication (`message` object), or p
   * `void setPayload(final String payload);` - sets the message payload (so that for instance you can reformat the message before displaying it or logging)
   * `int getQoS();` - gets the quality of service
   * `boolean isRetained();` - gets the retained flag
+  * `byte[] getRawPayload();` - gets the binary payload of the message
+  * `void setRawPayload(final byte[] payload);` - sets the binary payload
 
 ## Diagnostic logging ##
 
