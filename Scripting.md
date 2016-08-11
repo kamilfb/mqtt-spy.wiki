@@ -18,6 +18,8 @@ In order to publish messages, the script must call an appropriate method on the 
   * `mqtt.publish(topic, stringPayload, qos, retained);`
   * `mqtt.publish(topic, binaryPayload, qos, retained);`
 
+For an example of publishing a binary payload see https://github.com/kamilfb/mqtt-spy/blob/development/mqtt-spy/src/test/resources/scripts/publish_image.js
+
 #### Publishing parametrised messages (mqtt-spy only) ####
 
 mqtt-spy, apart from supporting standard manual publications, allows you to define your message parameters (i.e. topic, payload, QoS, retained) and then pass it to a chosen script for publication.
