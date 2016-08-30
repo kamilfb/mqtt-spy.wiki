@@ -2,13 +2,15 @@
 
 Please use with caution and report any issues:
 
-  * Experimental support for displaying messages in a list (#74)
+  * Experimental support for displaying messages in a list ([#74](https://github.com/kamilfb/mqtt-spy/issues/74))
   * Experimental support for changing message browser layout
   * Script & UI subscription fix ([#93](https://github.com/kamilfb/mqtt-spy/issues/93))
   * Script's onMessage fix ([#97](https://github.com/kamilfb/mqtt-spy/issues/97))
   * Clearing subscription history fix ([#98](https://github.com/kamilfb/mqtt-spy/issues/98))
 
 Latest version: 0.6.0 beta (build 52) - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.6.0-beta-b52-jar-with-dependencies.jar)
+
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.4_message-list.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.4_messsage-list.png)
 
 ## 0.5.3 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.3) on 01/08/2016) ##
 
