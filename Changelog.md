@@ -10,7 +10,7 @@ Please use with caution and report any issues:
 
 Latest version: 0.6.0 beta (build 52) - [Mirror HTTP Server](http://tinyurl.com/mqtt-spy-download/mqtt-spy-0.6.0-beta-b52-jar-with-dependencies.jar)
 
-![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.4_message-list.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.4_messsage-list.png)
+![http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.4_message-list.png](http://baczkowicz.pl/mqtt-spy/images/mqtt-spy_v0.5.4_message-list.png)
 
 ## 0.5.3 ([released](https://github.com/kamilfb/mqtt-spy/releases/tag/mqtt-spy_v0.5.3) on 01/08/2016) ##
 
