@@ -3,7 +3,7 @@
 Please use with caution and report any issues:
 
   * Experimental support for displaying messages in a list ([#74](https://github.com/kamilfb/mqtt-spy/issues/74))
-  * Experimental support for changing message browser layout
+  * Experimental support for changing message browser layout (Tools -> Layout)
   * Script & UI subscription fix ([#93](https://github.com/kamilfb/mqtt-spy/issues/93))
   * Script's onMessage fix ([#97](https://github.com/kamilfb/mqtt-spy/issues/97))
   * Clearing subscription history fix ([#98](https://github.com/kamilfb/mqtt-spy/issues/98))
