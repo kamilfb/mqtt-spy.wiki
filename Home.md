@@ -1,4 +1,4 @@
-<img src="https://eclipse.org/paho/images/paho_logo_400.png" align="left" height="100" width="300" hspace="30" vspace="20">
+<img src="https://eclipse.org/paho/images/paho_logo_400.png" align="left" width="200" height="70"  hspace="30" vspace="20">
 
 ## Moving to Eclipse Paho ###
 
