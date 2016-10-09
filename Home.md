@@ -1,3 +1,11 @@
+<img src="https://eclipse.org/paho/images/paho_logo_400.png" align="left" hspace="30" vspace="20">
+
+## Moving to Eclipse Paho ###
+
+**The project is being moved to Eclipse Paho - please use the new GitHub repo at https://github.com/eclipse/paho.mqtt-spy. Don't forget to star it too! This repo will only be kept as an archive/reference.**
+
+## Project Info ##
+
 <img src="http://baczkowicz.pl/mqtt-spy/images/mqtt-spy-logo.png" align="left" hspace="30" vspace="5">
 
 mqtt-spy is an open source utility intended to help you with monitoring activity on MQTT topics. It's been designed to deal with high volumes of messages, as well as occasional publications.
